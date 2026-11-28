@@ -1,9 +1,8 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { ChevronRight, SlidersHorizontal } from "lucide-react";
 import banner from "../assets/image/products-banner.png";
 import ProductCard from "../components/ProductCard";
-import products from "../data/products";
 
 const categories = ["All", "Cakes", "Cookies", "Candy", "Chocolate"];
 const priceRanges = [
@@ -14,12 +13,41 @@ const priceRanges = [
 ];
 
 function Products() {
+  const [products, setProducts] = useState([]);
+  const [isLoading, setIsLoading] = useState(true);
+  const [loadError, setLoadError] = useState("");
   const [searchParams, setSearchParams] = useSearchParams();
   const categoryFromUrl = searchParams.get("category");
   const selectedCategory = categories.includes(categoryFromUrl)
     ? categoryFromUrl
     : "All";
   const [selectedPriceRanges, setSelectedPriceRanges] = useState([]);
+
+  useEffect(() => {
+    let isMounted = true;
+
+    import("../data/products")
+      .then(({ default: loadedProducts }) => {
+        if (!Array.isArray(loadedProducts)) {
+          throw new Error("Product data is unavailable.");
+        }
+
+        if (isMounted) {
+          setProducts(loadedProducts);
+          setIsLoading(false);
+        }
+      })
+      .catch(() => {
+        if (isMounted) {
+          setLoadError("We could not load our products. Please try again later.");
+          setIsLoading(false);
+        }
+      });
+
+    return () => {
+      isMounted = false;
+    };
+  }, []);
 
   function togglePriceRange(label) {
     setSelectedPriceRanges((current) =>
@@ -103,23 +131,37 @@ function Products() {
         </aside>
 
         <section className="min-w-0">
-          <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
-            <div>
-              <h2 className="text-xl font-extrabold text-[#25191d] sm:text-2xl">Our Sweet Collection</h2>
-              <p className="mt-1 text-sm text-gray-500">Find your favorite treats.</p>
+          {isLoading ? (
+            <div className="flex min-h-64 flex-col items-center justify-center rounded-xl border border-pink-100 bg-white px-5 py-12 text-center shadow-sm">
+              <span className="h-10 w-10 animate-spin rounded-full border-4 border-pink-100 border-t-pink-500" aria-hidden="true" />
+              <p className="mt-4 text-sm font-semibold text-gray-700">Loading our sweet collection...</p>
             </div>
-            <span className="rounded-full bg-white px-3 py-2 text-xs text-gray-600 shadow-sm sm:text-sm">{filteredProducts.length} products</span>
-          </div>
-          {filteredProducts.length > 0 ? (
-            <div className="grid grid-cols-1 items-stretch gap-4 sm:grid-cols-2 xl:grid-cols-4">
-              {filteredProducts.map((product) => <ProductCard key={product.id} product={product} />)}
+          ) : loadError ? (
+            <div role="alert" className="rounded-xl border border-pink-100 bg-white px-5 py-12 text-center shadow-sm">
+              <h2 className="font-bold text-gray-800">Something went wrong</h2>
+              <p className="mt-2 text-sm text-gray-500">{loadError}</p>
             </div>
           ) : (
-            <div className="rounded-xl border border-pink-100 bg-white px-5 py-12 text-center">
-              <h3 className="font-bold text-gray-800">No products found</h3>
-              <p className="mt-2 text-sm text-gray-500">Try another category or price range.</p>
-              <button type="button" onClick={clearFilters} className="mt-4 rounded-full bg-pink-500 px-5 py-2 text-sm font-semibold text-white hover:bg-pink-600">Reset Filters</button>
-            </div>
+            <>
+              <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+                <div>
+                  <h2 className="text-xl font-extrabold text-[#25191d] sm:text-2xl">Our Sweet Collection</h2>
+                  <p className="mt-1 text-sm text-gray-500">Find your favorite treats.</p>
+                </div>
+                <span className="rounded-full bg-white px-3 py-2 text-xs text-gray-600 shadow-sm sm:text-sm">{filteredProducts.length} products</span>
+              </div>
+              {filteredProducts.length > 0 ? (
+                <div className="grid grid-cols-1 items-stretch gap-4 sm:grid-cols-2 xl:grid-cols-4">
+                  {filteredProducts.map((product) => <ProductCard key={product.id} product={product} />)}
+                </div>
+              ) : (
+                <div className="rounded-xl border border-pink-100 bg-white px-5 py-12 text-center">
+                  <h3 className="font-bold text-gray-800">No products found</h3>
+                  <p className="mt-2 text-sm text-gray-500">Try another category or price range.</p>
+                  <button type="button" onClick={clearFilters} className="mt-4 rounded-full bg-pink-500 px-5 py-2 text-sm font-semibold text-white hover:bg-pink-600">Reset Filters</button>
+                </div>
+              )}
+            </>
           )}
         </section>
       </div>

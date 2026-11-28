@@ -27,10 +27,10 @@ function CategorySection() {
             <Link
               key={category.name}
               to={`/products?category=${category.name}`}
-              className="group overflow-hidden rounded-2xl border border-pink-100 bg-[#fffafc] transition duration-300 hover:-translate-y-1 hover:border-pink-200 hover:shadow-[0_12px_30px_rgba(236,72,153,0.12)]"
+              className="group overflow-hidden rounded-2xl border border-pink-100 bg-[#fffafc] transition duration-300 hover:-translate-y-0.5 hover:border-pink-200 hover:shadow-[0_8px_22px_rgba(236,72,153,0.1)]"
             >
               <div className="relative h-56 overflow-hidden bg-pink-50 sm:h-48 lg:h-44 xl:h-48">
-                <img src={category.image} alt={category.name} loading="lazy" className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105" />
+                <img src={category.image} alt={category.name} loading="lazy" className="h-full w-full object-cover" />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-transparent opacity-70" />
               </div>
 
