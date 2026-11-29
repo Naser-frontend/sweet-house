@@ -88,12 +88,12 @@ function Products() {
   }
 
   return (
-    <main className="min-h-screen bg-[#fff8fa] pb-12">
-      <section className="relative flex min-h-[170px] items-center justify-center overflow-hidden bg-[#ffe8ef] px-5 py-8 sm:min-h-[190px]">
+    <main className="min-h-screen overflow-x-hidden bg-[#fff8fa] pb-12">
+      <section className="relative flex min-h-[160px] items-center justify-center overflow-hidden bg-[#ffe8ef] px-4 py-7 sm:min-h-[190px] sm:px-5 sm:py-8">
         <img src={banner} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full object-cover object-center" />
         <div className="relative z-10 text-center">
           <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.3em] text-pink-600 sm:text-xs">Sweet Moments Start Here</p>
-          <h1 className="text-3xl font-extrabold tracking-tight text-[#25191d] sm:text-4xl">Our Products</h1>
+          <h1 className="text-2xl font-extrabold tracking-tight text-[#25191d] sm:text-4xl">Our Products</h1>
           <div className="mt-3 flex items-center justify-center gap-2 text-xs sm:text-sm">
             <Link to="/" className="text-gray-600 hover:text-pink-600">Home</Link>
             <ChevronRight size={14} className="text-pink-500" />
@@ -102,8 +102,8 @@ function Products() {
         </div>
       </section>
 
-      <div className="mx-auto grid max-w-[1500px] grid-cols-1 items-start gap-5 px-4 pt-7 sm:px-6 lg:grid-cols-[210px_minmax(0,1fr)] lg:px-8">
-        <aside className="rounded-xl border border-pink-100 bg-white p-4 shadow-sm">
+      <div className="mx-auto grid max-w-[1500px] grid-cols-1 items-start gap-5 px-3 pt-6 sm:px-6 sm:pt-7 lg:grid-cols-[220px_minmax(0,1fr)] lg:px-8">
+        <aside className="min-w-0 rounded-xl border border-pink-100 bg-white p-4 shadow-sm">
           <div className="mb-5 flex items-center gap-2">
             <SlidersHorizontal size={18} className="text-pink-500" />
             <h2 className="font-bold text-gray-900">Filters</h2>
@@ -151,7 +151,7 @@ function Products() {
                 <span className="rounded-full bg-white px-3 py-2 text-xs text-gray-600 shadow-sm sm:text-sm">{filteredProducts.length} products</span>
               </div>
               {filteredProducts.length > 0 ? (
-                <div className="grid grid-cols-1 items-stretch gap-4 sm:grid-cols-2 xl:grid-cols-4">
+                  <div className="grid grid-cols-1 items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
                   {filteredProducts.map((product) => <ProductCard key={product.id} product={product} />)}
                 </div>
               ) : (

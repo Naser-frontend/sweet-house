@@ -82,7 +82,7 @@ function Contact() {
               <img
                 src={contactImage}
                 alt="Strawberry cake and cupcake"
-                className="max-h-[310px] w-full object-contain drop-shadow-xl sm:max-h-[390px] lg:max-h-[450px]"
+                className="h-auto max-h-[270px] w-full max-w-full object-contain drop-shadow-xl sm:max-h-[390px] lg:max-h-[450px]"
               />
             </div>
           </div>

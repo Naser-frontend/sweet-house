@@ -15,7 +15,7 @@ function Login() {
             <img
               src={bakeryImage}
               alt="Strawberry cupcake with fresh fruit"
-              className="h-48 w-full max-w-[18rem] object-contain drop-shadow-xl sm:h-60 sm:max-w-[20rem]"
+              className="h-44 w-full max-w-[16rem] object-contain drop-shadow-xl sm:h-60 sm:max-w-[20rem]"
             />
 
             <h1 className="mt-8 text-3xl font-extrabold tracking-tight text-[#25191d] sm:text-4xl">

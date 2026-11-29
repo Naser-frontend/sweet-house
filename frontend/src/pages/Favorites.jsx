@@ -11,13 +11,13 @@ function Favorites() {
   );
 
   return (
-    <main className="min-h-screen bg-[#fff8fa] px-4 py-10 sm:px-6 sm:py-12 lg:px-8 lg:py-14">
+    <main className="min-h-screen overflow-x-hidden bg-[#fff8fa] px-3 py-8 sm:px-6 sm:py-12 lg:px-8 lg:py-14">
       <div className="mx-auto max-w-7xl">
         <div className="mb-8 text-center sm:mb-10">
           <p className="text-xs font-bold uppercase tracking-[0.25em] text-pink-500 sm:text-sm">
             Your Sweet Collection
           </p>
-          <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-[#25191d] sm:text-4xl">
+          <h1 className="mt-2 text-2xl font-extrabold tracking-tight text-[#25191d] sm:text-4xl">
             My <span className="text-pink-500">Favorites</span>
           </h1>
           <p className="mx-auto mt-3 max-w-xl text-sm leading-7 text-gray-600 sm:text-base">
@@ -26,13 +26,13 @@ function Favorites() {
         </div>
 
         {favoriteProducts.length > 0 ? (
-          <div className="grid grid-cols-1 items-stretch gap-4 sm:grid-cols-2 xl:grid-cols-4">
+          <div className="grid grid-cols-1 items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {favoriteProducts.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}
           </div>
         ) : (
-          <section className="rounded-2xl border border-pink-100 bg-white px-5 py-14 text-center shadow-sm sm:px-8 sm:py-16">
+          <section className="rounded-2xl border border-pink-100 bg-white px-4 py-12 text-center shadow-sm sm:px-8 sm:py-16">
             <h2 className="text-2xl font-extrabold text-[#25191d] sm:text-3xl">
               No favorites yet
             </h2>

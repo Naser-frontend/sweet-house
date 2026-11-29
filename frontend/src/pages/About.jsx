@@ -55,7 +55,7 @@ function About() {
               </Link>
             </div>
             <div className="order-1 flex min-h-[290px] items-center justify-center px-4 pt-8 sm:min-h-[360px] sm:px-8 lg:order-2 lg:min-h-[520px] lg:px-2 lg:pt-0">
-              <img src={aboutHero} alt="Strawberry chocolate drip cake" className="max-h-[360px] w-full object-contain drop-shadow-xl sm:max-h-[430px] lg:max-h-[480px]" />
+              <img src={aboutHero} alt="Strawberry chocolate drip cake" className="h-auto max-h-[280px] w-full max-w-full object-contain drop-shadow-xl sm:max-h-[430px] lg:max-h-[480px]" />
             </div>
           </div>
         </section>
@@ -121,7 +121,7 @@ function About() {
               <p className="mt-3 max-w-md text-sm leading-6 text-[#5c3948] sm:text-base">Find a delicious favorite for yourself or share a little happiness with someone special.</p>
               <Link to="/products" className="mt-6 inline-flex items-center gap-2 rounded-full bg-pink-500 px-6 py-3 text-sm font-bold text-white shadow-md transition duration-300 hover:-translate-y-0.5 hover:bg-pink-600 hover:shadow-lg">Explore Our Products <span aria-hidden="true">&rarr;</span></Link>
             </div>
-            <div className="flex items-end justify-center px-6 pt-2 md:h-full md:px-4 md:pt-0"><img src={ctaImage} alt="Strawberry cake and cupcake" className="max-h-56 w-full object-contain sm:max-h-64 lg:max-h-72" /></div>
+            <div className="flex items-end justify-center px-6 pt-2 md:h-full md:px-4 md:pt-0"><img src={ctaImage} alt="Strawberry cake and cupcake" className="h-auto max-h-56 w-full max-w-full object-contain sm:max-h-64 lg:max-h-72" /></div>
           </div>
         </section>
       </main>

@@ -14,7 +14,7 @@ function Cart() {
   );
 
   return (
-    <main className="min-h-screen bg-[#fff8fa] px-4 py-10 sm:px-6 sm:py-12 lg:px-8">
+    <main className="min-h-screen overflow-x-hidden bg-[#fff8fa] px-3 py-8 sm:px-6 sm:py-12 lg:px-8">
       <div className="mx-auto max-w-7xl">
         <div className="mb-8 text-center">
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-pink-500">
@@ -29,7 +29,7 @@ function Cart() {
         </div>
 
         {cartItems.length === 0 ? (
-          <div className="rounded-2xl border border-pink-100 bg-white p-10 text-center shadow-sm">
+          <div className="rounded-2xl border border-pink-100 bg-white p-6 text-center shadow-sm sm:p-10">
             <h2 className="text-2xl font-bold text-gray-900">
               Your cart is empty
             </h2>
@@ -49,11 +49,11 @@ function Cart() {
               {cartItems.map((item, index) => (
                 <div
                   key={item.id}
-                  className={`flex flex-col gap-4 p-4 sm:flex-row sm:items-center sm:p-5 ${
+                    className={`flex min-w-0 flex-col gap-4 p-4 sm:flex-row sm:flex-wrap sm:items-center sm:p-5 lg:flex-nowrap ${
                     index > 0 ? "border-t border-pink-100" : ""
                   }`}
                 >
-                  <div className="h-24 w-full shrink-0 overflow-hidden rounded-xl bg-pink-50 sm:w-24">
+                  <div className="h-24 w-full shrink-0 overflow-hidden rounded-xl bg-pink-50 sm:h-24 sm:w-24">
                     {item.image ? (
                       <img
                         src={item.image}
@@ -76,7 +76,7 @@ function Cart() {
                     </p>
                   </div>
 
-                  <div className="flex items-center justify-between gap-4 sm:justify-end">
+                  <div className="flex w-full min-w-0 items-center justify-between gap-3 sm:ml-auto sm:w-full sm:justify-end lg:w-auto">
                     <div className="flex items-center overflow-hidden rounded-full border border-pink-100">
                       <button
                         type="button"
@@ -106,7 +106,7 @@ function Cart() {
                       </button>
                     </div>
 
-                    <p className="min-w-16 text-right text-base font-extrabold text-pink-500">
+                    <p className="min-w-[4rem] text-right text-base font-extrabold text-pink-500">
                       ${(item.price * item.quantity).toFixed(2)}
                     </p>
 
@@ -123,7 +123,7 @@ function Cart() {
               ))}
             </div>
 
-            <aside className="rounded-2xl border border-pink-100 bg-white p-5 shadow-sm sm:p-6 lg:sticky lg:top-6">
+            <aside className="rounded-2xl border border-pink-100 bg-white p-5 shadow-sm sm:p-6 lg:sticky lg:top-24">
               <h2 className="text-xl font-extrabold text-[#25191d]">
                 Order Summary
               </h2>
