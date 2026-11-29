@@ -4,8 +4,8 @@ import heroImage from "../assets/image/hero-cake.png";
 function HeroSection() {
   return (
     <section className="overflow-hidden bg-[#fff1f5]">
-      <div className="mx-auto grid min-h-[570px] max-w-7xl grid-cols-1 overflow-hidden sm:rounded-b-3xl md:grid-cols-2 md:items-stretch">
-        <div className="relative z-10 flex flex-col justify-center px-5 py-14 text-center sm:px-10 md:px-12 md:text-left lg:px-16">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 overflow-hidden sm:rounded-b-3xl md:min-h-[570px] md:grid-cols-2 md:items-stretch">
+        <div className="relative z-10 flex flex-col justify-center px-4 py-12 text-center sm:px-10 sm:py-14 md:px-12 md:text-left lg:px-16">
           <p className="mb-5 text-xs font-bold uppercase tracking-[0.3em] text-pink-600 sm:text-sm">
             Fresh <span className="mx-2">&bull;</span> Delicious
             <span className="mx-2">&bull;</span> Always
@@ -31,12 +31,12 @@ function HeroSection() {
           </Link>
         </div>
 
-        <div className="relative h-[330px] overflow-hidden sm:h-[430px] md:h-auto md:min-h-[570px]">
+        <div className="relative h-64 overflow-hidden sm:h-[390px] md:h-auto md:min-h-[570px]">
           <img
             src={heroImage}
             alt="Chocolate cake with strawberries, cupcakes, cookies, and candy"
             fetchPriority="high"
-            className="absolute inset-0 h-full w-full -translate-y-8 object-contain object-bottom md:-translate-y-10"
+            className="absolute inset-0 h-full w-full -translate-y-4 object-contain object-bottom sm:-translate-y-6 md:-translate-y-10"
           />
           <div className="absolute inset-y-0 left-0 w-12 bg-gradient-to-r from-[#fff1f5]/60 to-transparent md:w-20" />
         </div>

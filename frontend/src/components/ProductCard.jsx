@@ -11,7 +11,7 @@ function ProductCard({ product }) {
 
   return (
     <article className="group flex h-full min-w-0 flex-col overflow-hidden rounded-2xl border border-pink-100 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-      <div className="relative h-40 shrink-0 overflow-hidden bg-pink-50 sm:h-44 xl:h-40 2xl:h-44">
+      <div className="relative h-40 shrink-0 overflow-hidden bg-pink-50 sm:h-44 md:h-48 lg:h-44 xl:h-40 2xl:h-44">
         {image ? (
           <img
             src={image}

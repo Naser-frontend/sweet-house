@@ -52,8 +52,8 @@ function Navbar() {
   }
 
   return (
-    <header className="sticky top-0 z-50 border-b border-pink-200/70 bg-pink-50/80 shadow-sm backdrop-blur-md">
-      <nav className="mx-auto flex min-h-20 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8 lg:px-10">
+    <header className="sticky top-0 z-50 overflow-x-clip border-b border-pink-200/70 bg-pink-50/80 shadow-sm backdrop-blur-md">
+      <nav className="mx-auto flex min-h-16 max-w-7xl items-center justify-between gap-2 px-3 sm:min-h-20 sm:gap-4 sm:px-8 lg:px-10">
         {/* Logo */}
         <Link
           to="/"
@@ -64,7 +64,7 @@ function Navbar() {
           <img
             src={logo}
             alt="Sweet House"
-            className="h-12 w-auto object-contain sm:h-14"
+            className="h-10 w-auto max-w-[9.5rem] object-contain sm:h-12 sm:max-w-none lg:h-14"
           />
         </Link>
 
@@ -141,12 +141,12 @@ function Navbar() {
         </div>
 
         {/* Mobile Actions */}
-        <div className="flex items-center gap-3 md:hidden">
+        <div className="flex items-center gap-1.5 sm:gap-3 md:hidden">
           <NavLink
             to="/favorites"
             aria-label={`Favorites, ${favoriteCount} items`}
             onClick={closeMenu}
-            className={mobileActionLinkClass}
+            className={`${mobileActionLinkClass} sm:h-10 sm:w-10`}
           >
             <Heart
               aria-hidden="true"
@@ -165,7 +165,7 @@ function Navbar() {
             to="/cart"
             aria-label={`Shopping cart, ${cartCount} items`}
             onClick={closeMenu}
-            className={mobileActionLinkClass}
+            className={`${mobileActionLinkClass} sm:h-10 sm:w-10`}
           >
             <svg
               aria-hidden="true"
@@ -196,7 +196,7 @@ function Navbar() {
             aria-label={menuOpen ? "Close menu" : "Open menu"}
             aria-expanded={menuOpen}
             onClick={() => setMenuOpen((open) => !open)}
-            className="flex h-10 w-10 items-center justify-center rounded-full text-gray-800 transition hover:bg-pink-50 hover:text-pink-500"
+            className="flex h-9 w-9 items-center justify-center rounded-full text-gray-800 transition hover:bg-pink-50 hover:text-pink-500 sm:h-10 sm:w-10"
           >
             {menuOpen ? (
               <svg
@@ -235,8 +235,8 @@ function Navbar() {
 
       {/* Mobile Navigation */}
       {menuOpen && (
-        <div className="border-t border-pink-100 bg-white px-5 py-5 shadow-lg md:hidden">
-          <div className="mx-auto flex max-w-7xl flex-col gap-5">
+        <div className="border-t border-pink-100 bg-white px-4 py-4 shadow-lg sm:px-5 sm:py-5 md:hidden">
+          <div className="mx-auto flex max-w-7xl flex-col gap-4 sm:gap-5">
             {links.map((link) => (
               <NavLink
                 key={link.path}

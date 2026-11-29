@@ -14,9 +14,9 @@ const categories = [
 
 function CategorySection() {
   return (
-    <section className="bg-white px-5 py-16 sm:px-8 sm:py-20 lg:px-10">
+    <section className="bg-white px-4 py-12 sm:px-8 sm:py-20 lg:px-10">
       <div className="mx-auto max-w-7xl">
-        <div className="mb-10 text-center sm:mb-12">
+        <div className="mb-8 text-center sm:mb-12">
           <p className="mb-3 text-xs font-bold uppercase tracking-[0.25em] text-pink-500 sm:text-sm">Our Categories</p>
           <h2 className="mx-auto max-w-2xl text-3xl font-extrabold leading-tight tracking-tight text-[#25191d] sm:text-4xl lg:text-5xl">Explore Our <span className="text-pink-500">Sweet Collection</span></h2>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-gray-600 sm:text-base">Discover delicious treats made to make every moment a little sweeter.</p>
@@ -29,7 +29,7 @@ function CategorySection() {
               to={`/products?category=${category.name}`}
               className="group overflow-hidden rounded-2xl border border-pink-100 bg-[#fffafc] transition duration-300 hover:-translate-y-0.5 hover:border-pink-200 hover:shadow-[0_8px_22px_rgba(236,72,153,0.1)]"
             >
-              <div className="relative h-56 overflow-hidden bg-pink-50 sm:h-48 lg:h-44 xl:h-48">
+              <div className="relative h-52 overflow-hidden bg-pink-50 sm:h-48 md:h-52 lg:h-44 xl:h-48">
                 <img src={category.image} alt={category.name} loading="lazy" className="h-full w-full object-cover" />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-transparent opacity-70" />
               </div>

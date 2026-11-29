@@ -5,7 +5,7 @@ import WhyChooseUs from "../components/WhyChooseUs";
 import Footer from "../components/Footer";
 function Home() {
   return (
-    <div>
+    <div className="overflow-x-hidden">
       <HeroSection />
 
       <CategorySection/>

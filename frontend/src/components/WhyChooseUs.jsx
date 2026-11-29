@@ -20,7 +20,7 @@ const features = [
 
 function WhyChooseUs() {
   return (
-    <section className="bg-[#fff8fa] px-5 py-16 sm:px-8 sm:py-20 lg:px-10">
+    <section className="bg-[#fff8fa] px-4 py-12 sm:px-8 sm:py-20 lg:px-10">
       <div className="mx-auto max-w-7xl">
         <div className="mb-10 text-center sm:mb-12">
           <h2 className="text-3xl font-extrabold tracking-tight text-[#25191d] sm:text-4xl">
@@ -31,7 +31,7 @@ function WhyChooseUs() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-3 sm:gap-0">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-0 md:grid-cols-3">
           {features.map((feature, index) => {
             const Icon = feature.icon;
 
@@ -40,7 +40,7 @@ function WhyChooseUs() {
                 key={feature.title}
                 className={`flex flex-col items-center px-4 text-center sm:px-8 lg:px-12 ${
                   index > 0
-                    ? "border-t border-pink-200 pt-8 sm:border-l sm:border-t-0 sm:pt-0"
+                    ? "border-t border-pink-200 pt-8 sm:pt-8 md:border-l md:border-t-0 md:pt-0"
                     : ""
                 }`}
               >

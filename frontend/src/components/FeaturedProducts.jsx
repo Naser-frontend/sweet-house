@@ -8,7 +8,7 @@ function FeaturedProducts() {
   );
 
   return (
-    <section className="bg-white px-5 py-16 sm:px-8 sm:py-20 lg:px-10">
+    <section className="bg-white px-4 py-12 sm:px-8 sm:py-20 lg:px-10">
       <div className="mx-auto max-w-7xl">
         <div className="relative mb-8 text-center sm:mb-10">
           <div>
@@ -24,7 +24,7 @@ function FeaturedProducts() {
             <span className="transition-transform duration-300 group-hover:translate-x-1">&rarr;</span>
           </Link>
         </div>
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
           {featuredProducts.map((product) => <ProductCard key={product.id} product={product} />)}
         </div>
       </div>
