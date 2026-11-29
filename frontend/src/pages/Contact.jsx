@@ -53,17 +53,17 @@ function Contact() {
 
   return (
     <div className="bg-white">
-      <main>
+      <main className="overflow-x-hidden">
         <section className="px-4 py-8 sm:px-6 sm:py-10 lg:px-8 lg:py-12">
-          <div className="mx-auto grid max-w-7xl overflow-hidden rounded-2xl border border-pink-100 bg-gradient-to-br from-[#fff7fa] via-[#ffeaf2] to-[#ffd1e3] shadow-[0_14px_34px_rgba(236,72,153,0.1)] lg:min-h-[500px] lg:grid-cols-2 lg:items-center lg:rounded-3xl">
-            <div className="px-2 py-12 text-center sm:px-8 sm:py-16 lg:px-14 lg:text-left">
-              <div className="mb-5 flex items-center justify-center gap-3 text-xs font-bold uppercase tracking-[0.3em] text-pink-500 lg:justify-start">
+          <div className="mx-auto grid min-w-0 max-w-7xl overflow-hidden rounded-2xl border border-pink-100 bg-gradient-to-br from-[#fff7fa] via-[#ffeaf2] to-[#ffd1e3] shadow-[0_14px_34px_rgba(236,72,153,0.1)] lg:min-h-[500px] lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-center lg:rounded-3xl">
+            <div className="min-w-0 px-2 py-10 text-center sm:px-8 sm:py-16 lg:px-14 lg:text-left">
+              <div className="mb-5 flex items-center justify-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-pink-500 sm:tracking-[0.3em] lg:justify-start">
                 <span className="h-px w-5 bg-pink-500" aria-hidden="true" />
                 Contact Us
                 <span className="h-px w-5 bg-pink-500" aria-hidden="true" />
               </div>
 
-              <h1 className="text-4xl font-extrabold leading-[1.08] tracking-tight text-[#25191d] sm:text-5xl lg:text-6xl">
+              <h1 className="text-3xl font-extrabold leading-[1.08] tracking-tight text-[#25191d] sm:text-5xl lg:text-6xl">
                 Let&apos;s Get in
                 <span className="mt-2 block text-pink-500">Touch</span>
               </h1>
@@ -78,7 +78,7 @@ function Contact() {
               </div>
             </div>
 
-            <div className="flex min-h-[280px] items-center justify-center px-5 pb-8 sm:min-h-[360px] sm:px-10 sm:pb-10 lg:min-h-[500px] lg:px-4 lg:pb-0">
+            <div className="flex min-w-0 min-h-[240px] items-center justify-center px-5 pb-8 sm:min-h-[360px] sm:px-10 sm:pb-10 lg:min-h-[500px] lg:px-4 lg:pb-0">
               <img
                 src={contactImage}
                 alt="Strawberry cake and cupcake"

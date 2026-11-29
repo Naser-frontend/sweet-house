@@ -32,16 +32,16 @@ const values = [
 function About() {
   return (
     <div className="bg-white">
-      <main>
+      <main className="overflow-x-hidden">
         <section className="px-4 py-8 sm:px-6 sm:py-10 lg:px-8 lg:py-12">
-          <div className="mx-auto grid max-w-7xl overflow-hidden rounded-2xl border border-pink-100 bg-gradient-to-br from-[#fff7fa] via-[#ffeaf2] to-[#ffd1e3] shadow-[0_14px_34px_rgba(236,72,153,0.1)] lg:min-h-[520px] lg:grid-cols-2 lg:items-center lg:rounded-3xl">
-            <div className="order-2 px-2 py-10 text-center sm:px-8 lg:order-1 lg:px-14 lg:py-16 lg:text-left">
-              <div className="mb-5 flex items-center justify-center gap-3 text-xs font-bold uppercase tracking-[0.3em] text-pink-500 md:justify-start">
+          <div className="mx-auto grid min-w-0 max-w-7xl overflow-hidden rounded-2xl border border-pink-100 bg-gradient-to-br from-[#fff7fa] via-[#ffeaf2] to-[#ffd1e3] shadow-[0_14px_34px_rgba(236,72,153,0.1)] lg:min-h-[520px] lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-center lg:rounded-3xl">
+            <div className="order-2 min-w-0 px-2 py-10 text-center sm:px-8 lg:order-1 lg:px-14 lg:py-16 lg:text-left">
+              <div className="mb-5 flex items-center justify-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-pink-500 sm:tracking-[0.3em] md:justify-start">
                 <span className="h-px w-5 bg-pink-500" aria-hidden="true" />
                 About Us
                 <span className="h-px w-5 bg-pink-500" aria-hidden="true" />
               </div>
-              <h1 className="text-4xl font-extrabold leading-[1.08] tracking-tight text-[#25191d] sm:text-5xl lg:text-6xl">
+              <h1 className="text-3xl font-extrabold leading-[1.08] tracking-tight text-[#25191d] sm:text-5xl lg:text-6xl">
                 Sweet House
                 <span className="mt-2 block text-pink-500">
                   Our Story <Heart className="mb-1 inline-block" size={34} fill="currentColor" aria-hidden="true" />
@@ -54,18 +54,18 @@ function About() {
                 Explore Our Treats <span aria-hidden="true">&rarr;</span>
               </Link>
             </div>
-            <div className="order-1 flex min-h-[290px] items-center justify-center px-4 pt-8 sm:min-h-[360px] sm:px-8 lg:order-2 lg:min-h-[520px] lg:px-2 lg:pt-0">
+            <div className="order-1 flex min-w-0 min-h-[250px] items-center justify-center px-4 pt-8 sm:min-h-[360px] sm:px-8 lg:order-2 lg:min-h-[520px] lg:px-2 lg:pt-0">
               <img src={aboutHero} alt="Strawberry chocolate drip cake" className="h-auto max-h-[280px] w-full max-w-full object-contain drop-shadow-xl sm:max-h-[430px] lg:max-h-[480px]" />
             </div>
           </div>
         </section>
 
         <section className="bg-[#fff9fb] px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
-          <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-2 lg:gap-16">
+          <div className="mx-auto grid min-w-0 max-w-7xl items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-16">
             <div className="overflow-hidden rounded-2xl border border-pink-100 bg-white p-2 shadow-[0_12px_30px_rgba(236,72,153,0.1)] sm:rounded-3xl">
-              <img src={storyImage} alt="Pink and chocolate cupcakes" className="h-72 w-full rounded-xl object-cover sm:h-96 sm:rounded-2xl" />
+              <img src={storyImage} alt="Pink and chocolate cupcakes" className="h-56 w-full rounded-xl object-cover sm:h-72 md:h-80 lg:h-96 sm:rounded-2xl" />
             </div>
-            <div className="lg:pr-8">
+            <div className="min-w-0 lg:pr-8">
               <p className="text-xs font-bold uppercase tracking-[0.25em] text-pink-500">Our Story</p>
               <h2 className="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-[#25191d] sm:text-4xl lg:text-5xl">Baked with care,<span className="block text-pink-500">shared with love</span></h2>
               <p className="mt-5 text-sm leading-7 text-gray-600 sm:text-base">Sweet House started with a simple idea: every day feels better with a freshly baked treat. From family celebrations to little everyday joys, we make sweets that bring people together.</p>
