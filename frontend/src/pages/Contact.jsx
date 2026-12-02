@@ -19,8 +19,8 @@ const contactDetails = [
   {
     icon: Mail,
     label: "Email",
-    value: "hello@sweethouse.com",
-    href: "mailto:hello@sweethouse.com",
+    value: "info@sweethouse.com",
+    href: "mailto:info@sweethouse.com",
   },
   {
     icon: Clock3,
@@ -40,7 +40,7 @@ const frequentlyAskedQuestions = [
   },
   {
     question: "How can I contact Sweet House?",
-    answer: "You can call us at +93 794490787 or email hello@sweethouse.com. We are always happy to help.",
+    answer: "You can call us at +93 794490787 or email info@sweethouse.com. We are always happy to help.",
   },
   {
     question: "What are your opening hours?",
