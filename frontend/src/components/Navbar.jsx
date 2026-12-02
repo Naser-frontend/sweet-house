@@ -146,7 +146,7 @@ function Navbar() {
             to="/favorites"
             aria-label={`Favorites, ${favoriteCount} items`}
             onClick={closeMenu}
-            className={`${mobileActionLinkClass} sm:h-10 sm:w-10`}
+            className={(navLink) => `${mobileActionLinkClass(navLink)} sm:h-10 sm:w-10`}
           >
             <Heart
               aria-hidden="true"
@@ -165,7 +165,7 @@ function Navbar() {
             to="/cart"
             aria-label={`Shopping cart, ${cartCount} items`}
             onClick={closeMenu}
-            className={`${mobileActionLinkClass} sm:h-10 sm:w-10`}
+            className={(navLink) => `${mobileActionLinkClass(navLink)} sm:h-10 sm:w-10`}
           >
             <svg
               aria-hidden="true"
