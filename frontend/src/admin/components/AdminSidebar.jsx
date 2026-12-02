@@ -1,11 +1,27 @@
 import { NavLink } from "react-router-dom";
-import { LayoutDashboard, Package, Settings, ShoppingBag, Users } from "lucide-react";
+import {
+  BarChart3,
+  LayoutDashboard,
+  MessageSquare,
+  Package,
+  Percent,
+  Settings,
+  ShoppingBag,
+  Star,
+  Tags,
+  Users,
+} from "lucide-react";
 
 const adminLinks = [
   { label: "Dashboard", icon: LayoutDashboard, path: "/admin" },
   { label: "Products", icon: Package, path: "/admin/products" },
+  { label: "Categories", icon: Tags, path: "/admin/categories" },
   { label: "Orders", icon: ShoppingBag, path: "/admin/orders" },
   { label: "Customers", icon: Users, path: "/admin/customers" },
+  { label: "Messages", icon: MessageSquare, path: "/admin/messages" },
+  { label: "Discounts", icon: Percent, path: "/admin/discounts" },
+  { label: "Reviews", icon: Star, path: "/admin/reviews" },
+  { label: "Reports", icon: BarChart3, path: "/admin/reports" },
   { label: "Settings", icon: Settings, path: "/admin/settings" },
 ];
 

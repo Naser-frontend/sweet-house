@@ -14,6 +14,7 @@ import Checkout from "./pages/Checkout";
 import Favorites from "./pages/Favorites";
 import NotFound from "./pages/NotFound";
 import AdminDashboard from "./admin/pages/AdminDashboard";
+import AdminPlaceholder from "./admin/pages/AdminPlaceholder";
 
 function AppContent() {
   const location = useLocation();
@@ -34,6 +35,15 @@ function AppContent() {
         <Route path="/checkout" element={<Checkout />} />
         <Route path="/favorites" element={<Favorites />} />
         <Route path="/admin" element={<AdminDashboard />} />
+        <Route path="/admin/products" element={<AdminPlaceholder title="Products" message="Product management will be developed here later." />} />
+        <Route path="/admin/categories" element={<AdminPlaceholder title="Categories" message="Category management will be developed here later." />} />
+        <Route path="/admin/orders" element={<AdminPlaceholder title="Orders" message="Order management will be developed here later." />} />
+        <Route path="/admin/customers" element={<AdminPlaceholder title="Customers" message="Customer management will be developed here later." />} />
+        <Route path="/admin/messages" element={<AdminPlaceholder title="Messages" message="Customer messages will be managed here later." />} />
+        <Route path="/admin/discounts" element={<AdminPlaceholder title="Discounts" message="Discount management will be developed here later." />} />
+        <Route path="/admin/reviews" element={<AdminPlaceholder title="Reviews" message="Review management will be developed here later." />} />
+        <Route path="/admin/reports" element={<AdminPlaceholder title="Reports" message="Reports and analytics will be developed here later." />} />
+        <Route path="/admin/settings" element={<AdminPlaceholder title="Settings" message="Admin settings will be developed here later." />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </>
