@@ -10,6 +10,7 @@ import {
   Star,
   Tags,
   Users,
+  X,
 } from "lucide-react";
 
 const adminLinks = [
@@ -32,9 +33,13 @@ const linkClass = ({ isActive }) =>
       : "text-gray-600 hover:bg-pink-50 hover:text-pink-600"
   }`;
 
-function AdminSidebar() {
+function AdminSidebar({ isOpen, onClose }) {
   return (
-    <aside className="border-b border-pink-100 bg-white lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-64 lg:shrink-0 lg:flex-col lg:border-b-0 lg:border-r">
+    <aside
+      className={`fixed inset-y-0 left-0 z-[60] flex w-72 max-w-[85vw] flex-col border-r border-pink-100 bg-white shadow-xl transition-transform duration-300 lg:sticky lg:top-0 lg:z-auto lg:h-screen lg:w-64 lg:shrink-0 lg:translate-x-0 lg:shadow-none ${
+        isOpen ? "translate-x-0" : "-translate-x-full"
+      }`}
+    >
       <div className="flex items-center justify-between px-4 py-5 sm:px-6 lg:block lg:px-6 lg:py-7">
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.25em] text-pink-500">
@@ -44,14 +49,23 @@ function AdminSidebar() {
             Admin Panel
           </h1>
         </div>
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="Close admin menu"
+          className="flex h-9 w-9 items-center justify-center rounded-full text-gray-500 transition hover:bg-pink-50 hover:text-pink-500 lg:hidden"
+        >
+          <X size={20} aria-hidden="true" />
+        </button>
       </div>
 
-      <nav className="flex gap-2 overflow-x-auto px-4 pb-4 sm:px-6 lg:flex-1 lg:flex-col lg:overflow-visible lg:px-4 lg:py-2">
+      <nav className="flex flex-1 flex-col gap-2 overflow-y-auto px-4 pb-6 sm:px-6 lg:px-4 lg:py-2">
         {adminLinks.map(({ label, icon: Icon, path }) => (
           <NavLink
             key={path}
             to={path}
             end={path === "/admin"}
+            onClick={onClose}
             className={linkClass}
           >
             <Icon size={18} aria-hidden="true" />
