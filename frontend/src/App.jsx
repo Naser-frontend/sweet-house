@@ -15,6 +15,7 @@ import Favorites from "./pages/Favorites";
 import NotFound from "./pages/NotFound";
 import AdminDashboard from "./admin/pages/AdminDashboard";
 import AdminProducts from "./admin/pages/AdminProducts";
+import AdminCategories from "./admin/pages/AdminCategories";
 import AdminPlaceholder from "./admin/pages/AdminPlaceholder";
 
 function AppContent() {
@@ -37,7 +38,7 @@ function AppContent() {
         <Route path="/favorites" element={<Favorites />} />
         <Route path="/admin" element={<AdminDashboard />} />
         <Route path="/admin/products" element={<AdminProducts />} />
-        <Route path="/admin/categories" element={<AdminPlaceholder title="Categories" message="Category management will be developed here later." />} />
+        <Route path="/admin/categories" element={<AdminCategories />} />
         <Route path="/admin/orders" element={<AdminPlaceholder title="Orders" message="Order management will be developed here later." />} />
         <Route path="/admin/customers" element={<AdminPlaceholder title="Customers" message="Customer management will be developed here later." />} />
         <Route path="/admin/messages" element={<AdminPlaceholder title="Messages" message="Customer messages will be managed here later." />} />
