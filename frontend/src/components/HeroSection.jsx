@@ -5,7 +5,7 @@ function HeroSection() {
   return (
     <section className="overflow-hidden bg-[#fff1f5]">
       <div className="mx-auto grid max-w-7xl grid-cols-1 overflow-hidden sm:rounded-b-3xl md:min-h-[570px] md:grid-cols-2 md:items-stretch">
-        <div className="relative z-10 flex flex-col justify-center px-4 py-12 text-center sm:px-10 sm:py-14 md:px-12 md:text-left lg:px-16">
+        <div className="relative z-10 flex flex-col justify-center px-4 py-12 text-center sm:px-10 sm:py-14 md:px-12 md:text-start lg:px-16">
           <p className="mb-5 text-xs font-bold uppercase tracking-[0.3em] text-pink-600 sm:text-sm">
             Fresh <span className="mx-2">&bull;</span> Delicious
             <span className="mx-2">&bull;</span> Always
@@ -38,7 +38,7 @@ function HeroSection() {
             fetchPriority="high"
             className="absolute inset-0 h-full w-full -translate-y-4 object-contain object-bottom sm:-translate-y-6 md:-translate-y-10"
           />
-          <div className="absolute inset-y-0 left-0 w-12 bg-gradient-to-r from-[#fff1f5]/60 to-transparent md:w-20" />
+          <div className="absolute inset-y-0 start-0 w-12 bg-gradient-to-r from-[#fff1f5]/60 to-transparent md:w-20 rtl:bg-gradient-to-l" />
         </div>
       </div>
     </section>

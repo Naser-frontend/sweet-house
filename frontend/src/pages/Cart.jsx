@@ -76,7 +76,7 @@ function Cart() {
                     </p>
                   </div>
 
-                  <div className="flex w-full min-w-0 items-center justify-between gap-3 sm:ml-auto sm:w-full sm:justify-end lg:w-auto">
+                  <div className="flex w-full min-w-0 items-center justify-between gap-3 sm:ms-auto sm:w-full sm:justify-end lg:w-auto">
                     <div className="flex items-center overflow-hidden rounded-full border border-pink-100">
                       <button
                         type="button"
@@ -106,7 +106,7 @@ function Cart() {
                       </button>
                     </div>
 
-                    <p className="min-w-[4rem] text-right text-base font-extrabold text-pink-500">
+                    <p className="min-w-[4rem] text-end text-base font-extrabold text-pink-500">
                       ${(item.price * item.quantity).toFixed(2)}
                     </p>
 

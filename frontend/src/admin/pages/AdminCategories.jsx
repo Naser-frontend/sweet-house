@@ -223,7 +223,7 @@ function AdminCategories() {
                   Category Image URL
                 </label>
                 <div className="relative">
-                  <ImagePlus size={18} aria-hidden="true" className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-pink-400" />
+                  <ImagePlus size={18} aria-hidden="true" className="pointer-events-none absolute start-3 top-1/2 -translate-y-1/2 text-pink-400" />
                   <input
                     id="category-image"
                     name="image"
@@ -231,7 +231,7 @@ function AdminCategories() {
                     value={formData.image}
                     onChange={handleFormChange}
                     placeholder="Paste an image URL"
-                    className="mt-2 w-full rounded-xl border border-pink-100 bg-[#fffafc] py-3 pl-10 pr-3 text-sm text-[#25191d] outline-none transition placeholder:text-gray-400 focus:border-pink-400 focus:ring-2 focus:ring-pink-100"
+                    className="mt-2 w-full rounded-xl border border-pink-100 bg-[#fffafc] py-3 ps-10 pe-3 text-sm text-[#25191d] outline-none transition placeholder:text-gray-400 focus:border-pink-400 focus:ring-2 focus:ring-pink-100"
                   />
                 </div>
                 {formErrors.image && <p className="mt-1 text-xs text-red-600">{formErrors.image}</p>}
@@ -307,27 +307,27 @@ function AdminCategories() {
                 size={18}
                 strokeWidth={2}
                 aria-hidden="true"
-                className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-pink-400"
+                className="pointer-events-none absolute start-3 top-1/2 -translate-y-1/2 text-pink-400"
               />
               <input
                 type="search"
                 value={searchTerm}
                 onChange={(event) => setSearchTerm(event.target.value)}
                 placeholder="Search categories"
-                className="w-full rounded-xl border border-pink-100 bg-[#fffafc] py-3 pl-10 pr-3 text-sm text-[#25191d] outline-none transition placeholder:text-gray-400 focus:border-pink-400 focus:ring-2 focus:ring-pink-100"
+                className="w-full rounded-xl border border-pink-100 bg-[#fffafc] py-3 ps-10 pe-3 text-sm text-[#25191d] outline-none transition placeholder:text-gray-400 focus:border-pink-400 focus:ring-2 focus:ring-pink-100"
               />
             </label>
           </div>
 
           <div className="mt-6 overflow-x-auto rounded-xl border border-pink-100">
-            <table className="w-full min-w-[900px] text-left text-sm">
+            <table className="w-full min-w-[900px] text-start text-sm">
               <thead className="bg-[#fff8fa] text-xs uppercase tracking-[0.12em] text-gray-500">
                 <tr>
                   <th scope="col" className="px-4 py-4 font-bold">Category</th>
                   <th scope="col" className="px-4 py-4 font-bold">Description</th>
                   <th scope="col" className="px-4 py-4 font-bold">Products</th>
                   <th scope="col" className="px-4 py-4 font-bold">Status</th>
-                  <th scope="col" className="px-4 py-4 text-right font-bold">Action</th>
+                  <th scope="col" className="px-4 py-4 text-end font-bold">Action</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-pink-100 bg-white">
@@ -360,7 +360,7 @@ function AdminCategories() {
                           {category.status}
                         </span>
                       </td>
-                      <td className="px-4 py-4 text-right">
+                      <td className="px-4 py-4 text-end">
                         <div className="flex justify-end gap-1">
                           <button
                             type="button"

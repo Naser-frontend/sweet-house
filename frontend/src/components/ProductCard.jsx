@@ -30,7 +30,7 @@ function ProductCard({ product }) {
           aria-label={favorite ? `Remove ${name} from favorites` : `Add ${name} to favorites`}
           aria-pressed={favorite}
           onClick={() => toggleFavorite(id)}
-          className={`absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full shadow-md transition ${favorite ? "bg-pink-500 text-white" : "bg-white text-pink-500 hover:bg-pink-500 hover:text-white"}`}
+          className={`absolute end-3 top-3 flex h-9 w-9 items-center justify-center rounded-full shadow-md transition ${favorite ? "bg-pink-500 text-white" : "bg-white text-pink-500 hover:bg-pink-500 hover:text-white"}`}
         >
           <Heart size={18} strokeWidth={1.8} fill={favorite ? "currentColor" : "none"} />
         </button>

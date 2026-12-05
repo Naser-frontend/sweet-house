@@ -111,7 +111,7 @@ function Products() {
           <h3 className="mb-3 text-sm font-bold text-gray-800">Categories</h3>
           <div className="flex flex-wrap gap-1 lg:flex-col">
             {categories.map((category) => (
-              <button key={category} type="button" aria-pressed={selectedCategory === category} onClick={() => setSearchParams(category === "All" ? {} : { category })} className={`rounded-lg px-3 py-2 text-left text-sm transition ${selectedCategory === category ? "bg-pink-100 font-semibold text-pink-600" : "text-gray-600 hover:bg-pink-50 hover:text-pink-500"}`}>
+              <button key={category} type="button" aria-pressed={selectedCategory === category} onClick={() => setSearchParams(category === "All" ? {} : { category })} className={`rounded-lg px-3 py-2 text-start text-sm transition ${selectedCategory === category ? "bg-pink-100 font-semibold text-pink-600" : "text-gray-600 hover:bg-pink-50 hover:text-pink-500"}`}>
                 {category}
               </button>
             ))}

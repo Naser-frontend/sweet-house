@@ -56,7 +56,7 @@ function Contact() {
       <main className="overflow-x-hidden">
         <section className="px-4 py-8 sm:px-6 sm:py-10 lg:px-8 lg:py-12">
           <div className="mx-auto grid min-w-0 max-w-7xl overflow-hidden rounded-2xl border border-pink-100 bg-gradient-to-br from-[#fff7fa] via-[#ffeaf2] to-[#ffd1e3] shadow-[0_14px_34px_rgba(236,72,153,0.1)] lg:min-h-[500px] lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-center lg:rounded-3xl">
-            <div className="min-w-0 px-2 py-10 text-center sm:px-8 sm:py-16 lg:px-14 lg:text-left">
+            <div className="min-w-0 px-2 py-10 text-center sm:px-8 sm:py-16 lg:px-14 lg:text-start">
               <div className="mb-5 flex items-center justify-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-pink-500 sm:tracking-[0.3em] lg:justify-start">
                 <span className="h-px w-5 bg-pink-500" aria-hidden="true" />
                 Contact Us
@@ -136,16 +136,16 @@ function Contact() {
                 <div>
                   <label htmlFor="full-name" className="text-sm font-semibold text-[#25191d]">Full Name</label>
                   <div className="relative mt-2">
-                    <UserRound className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-pink-400" size={18} aria-hidden="true" />
-                    <input id="full-name" name="fullName" type="text" autoComplete="name" required placeholder="Your full name" className="w-full rounded-xl border border-pink-100 bg-white/80 py-3 pl-11 pr-4 text-sm text-[#25191d] outline-none transition placeholder:text-gray-400 focus:border-pink-400 focus:bg-white focus:ring-4 focus:ring-pink-100" />
+                    <UserRound className="pointer-events-none absolute start-4 top-1/2 -translate-y-1/2 text-pink-400" size={18} aria-hidden="true" />
+                    <input id="full-name" name="fullName" type="text" autoComplete="name" required placeholder="Your full name" className="w-full rounded-xl border border-pink-100 bg-white/80 py-3 ps-11 pe-4 text-sm text-[#25191d] outline-none transition placeholder:text-gray-400 focus:border-pink-400 focus:bg-white focus:ring-4 focus:ring-pink-100" />
                   </div>
                 </div>
 
                 <div>
                   <label htmlFor="email-address" className="text-sm font-semibold text-[#25191d]">Email Address</label>
                   <div className="relative mt-2">
-                    <Mail className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-pink-400" size={18} aria-hidden="true" />
-                    <input id="email-address" name="email" type="email" autoComplete="email" required placeholder="you@example.com" className="w-full rounded-xl border border-pink-100 bg-white/80 py-3 pl-11 pr-4 text-sm text-[#25191d] outline-none transition placeholder:text-gray-400 focus:border-pink-400 focus:bg-white focus:ring-4 focus:ring-pink-100" />
+                    <Mail className="pointer-events-none absolute start-4 top-1/2 -translate-y-1/2 text-pink-400" size={18} aria-hidden="true" />
+                    <input id="email-address" name="email" type="email" autoComplete="email" required placeholder="you@example.com" className="w-full rounded-xl border border-pink-100 bg-white/80 py-3 ps-11 pe-4 text-sm text-[#25191d] outline-none transition placeholder:text-gray-400 focus:border-pink-400 focus:bg-white focus:ring-4 focus:ring-pink-100" />
                   </div>
                 </div>
               </div>
@@ -153,16 +153,16 @@ function Contact() {
               <div>
                 <label htmlFor="subject" className="text-sm font-semibold text-[#25191d]">Subject</label>
                 <div className="relative mt-2">
-                  <FileText className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-pink-400" size={18} aria-hidden="true" />
-                  <input id="subject" name="subject" type="text" required placeholder="How can we help?" className="w-full rounded-xl border border-pink-100 bg-white/80 py-3 pl-11 pr-4 text-sm text-[#25191d] outline-none transition placeholder:text-gray-400 focus:border-pink-400 focus:bg-white focus:ring-4 focus:ring-pink-100" />
+                  <FileText className="pointer-events-none absolute start-4 top-1/2 -translate-y-1/2 text-pink-400" size={18} aria-hidden="true" />
+                  <input id="subject" name="subject" type="text" required placeholder="How can we help?" className="w-full rounded-xl border border-pink-100 bg-white/80 py-3 ps-11 pe-4 text-sm text-[#25191d] outline-none transition placeholder:text-gray-400 focus:border-pink-400 focus:bg-white focus:ring-4 focus:ring-pink-100" />
                 </div>
               </div>
 
               <div>
                 <label htmlFor="message" className="text-sm font-semibold text-[#25191d]">Message</label>
                 <div className="relative mt-2">
-                  <MessageSquare className="pointer-events-none absolute left-4 top-4 text-pink-400" size={18} aria-hidden="true" />
-                  <textarea id="message" name="message" rows="6" required placeholder="Tell us a little about your question or sweet idea..." className="w-full resize-y rounded-xl border border-pink-100 bg-white/80 py-3 pl-11 pr-4 text-sm leading-6 text-[#25191d] outline-none transition placeholder:text-gray-400 focus:border-pink-400 focus:bg-white focus:ring-4 focus:ring-pink-100" />
+                  <MessageSquare className="pointer-events-none absolute start-4 top-4 text-pink-400" size={18} aria-hidden="true" />
+                  <textarea id="message" name="message" rows="6" required placeholder="Tell us a little about your question or sweet idea..." className="w-full resize-y rounded-xl border border-pink-100 bg-white/80 py-3 ps-11 pe-4 text-sm leading-6 text-[#25191d] outline-none transition placeholder:text-gray-400 focus:border-pink-400 focus:bg-white focus:ring-4 focus:ring-pink-100" />
                 </div>
               </div>
 
@@ -194,7 +194,7 @@ function Contact() {
                       aria-expanded={isOpen}
                       aria-controls={answerId}
                       onClick={() => setOpenFaq(isOpen ? null : index)}
-                      className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-bold text-[#25191d] transition hover:bg-pink-50 sm:px-6 sm:py-5 sm:text-base"
+                      className="flex w-full items-center justify-between gap-4 px-5 py-4 text-start text-sm font-bold text-[#25191d] transition hover:bg-pink-50 sm:px-6 sm:py-5 sm:text-base"
                     >
                       <span>{faq.question}</span>
                       <ChevronDown size={20} aria-hidden="true" className={`shrink-0 text-pink-500 transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`} />

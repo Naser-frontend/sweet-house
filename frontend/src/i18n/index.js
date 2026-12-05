@@ -28,4 +28,15 @@ i18n.use(initReactI18next).init({
   },
 });
 
+function updateDocumentLanguage(language) {
+  if (typeof document === "undefined") return;
+
+  const normalizedLanguage = language?.split("-")[0] || "fa";
+  document.documentElement.lang = normalizedLanguage;
+  document.documentElement.dir = getLanguageDirection(normalizedLanguage);
+}
+
+i18n.on("languageChanged", updateDocumentLanguage);
+updateDocumentLanguage(i18n.resolvedLanguage || i18n.language);
+
 export default i18n;

@@ -42,7 +42,7 @@ function ProductDetails() {
         <section className="grid min-w-0 grid-cols-1 gap-6 rounded-3xl border border-pink-100 bg-white p-3 shadow-sm sm:gap-7 sm:p-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-10 lg:p-8">
           <div className="relative h-72 min-w-0 overflow-hidden rounded-2xl bg-pink-50 sm:h-[380px] lg:h-auto lg:min-h-[440px]">
             <img src={product.image} alt={product.name} className="absolute inset-0 h-full w-full object-contain p-3 sm:p-5" />
-            <span className="absolute left-4 top-4 rounded-full bg-white/95 px-4 py-2 text-xs font-semibold text-pink-600 shadow-sm">{product.category}</span>
+            <span className="absolute start-4 top-4 rounded-full bg-white/95 px-4 py-2 text-xs font-semibold text-pink-600 shadow-sm">{product.category}</span>
           </div>
           <div className="flex flex-col justify-center py-2 lg:py-4">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-pink-500">Sweet Collection</p>

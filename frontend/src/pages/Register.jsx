@@ -105,8 +105,8 @@ function Register() {
                 <div>
                   <label htmlFor="register-full-name" className="text-sm font-semibold text-[#25191d]">Full Name</label>
                   <div className="relative mt-2">
-                    <UserRound className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-pink-400" size={18} aria-hidden="true" />
-                    <input id="register-full-name" name="fullName" value={formData.fullName} onChange={handleChange} autoComplete="name" placeholder="Enter your full name" aria-invalid={Boolean(errors.fullName)} className={`${inputClass("fullName")} pl-11 pr-4`} />
+                    <UserRound className="pointer-events-none absolute start-4 top-1/2 -translate-y-1/2 text-pink-400" size={18} aria-hidden="true" />
+                    <input id="register-full-name" name="fullName" value={formData.fullName} onChange={handleChange} autoComplete="name" placeholder="Enter your full name" aria-invalid={Boolean(errors.fullName)} className={`${inputClass("fullName")} ps-11 pe-4`} />
                   </div>
                   {errors.fullName && <p className="mt-1 text-xs text-red-500">{errors.fullName}</p>}
                 </div>
@@ -114,8 +114,8 @@ function Register() {
                 <div>
                   <label htmlFor="register-email" className="text-sm font-semibold text-[#25191d]">Email Address</label>
                   <div className="relative mt-2">
-                    <Mail className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-pink-400" size={18} aria-hidden="true" />
-                    <input id="register-email" name="email" type="email" value={formData.email} onChange={handleChange} autoComplete="email" placeholder="Enter your email" aria-invalid={Boolean(errors.email)} className={`${inputClass("email")} pl-11 pr-4`} />
+                    <Mail className="pointer-events-none absolute start-4 top-1/2 -translate-y-1/2 text-pink-400" size={18} aria-hidden="true" />
+                    <input id="register-email" name="email" type="email" value={formData.email} onChange={handleChange} autoComplete="email" placeholder="Enter your email" aria-invalid={Boolean(errors.email)} className={`${inputClass("email")} ps-11 pe-4`} />
                   </div>
                   {errors.email && <p className="mt-1 text-xs text-red-500">{errors.email}</p>}
                 </div>
@@ -123,9 +123,9 @@ function Register() {
                 <div>
                   <label htmlFor="register-password" className="text-sm font-semibold text-[#25191d]">Password</label>
                   <div className="relative mt-2">
-                    <LockKeyhole className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-pink-400" size={18} aria-hidden="true" />
-                    <input id="register-password" name="password" type={showPassword ? "text" : "password"} value={formData.password} onChange={handleChange} autoComplete="new-password" placeholder="Create a password" aria-invalid={Boolean(errors.password)} className={`${inputClass("password")} pl-11 pr-12`} />
-                    <button type="button" onClick={() => setShowPassword((visible) => !visible)} aria-label={showPassword ? "Hide password" : "Show password"} className="absolute right-3 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full text-gray-400 transition hover:bg-pink-50 hover:text-pink-500">
+                    <LockKeyhole className="pointer-events-none absolute start-4 top-1/2 -translate-y-1/2 text-pink-400" size={18} aria-hidden="true" />
+                    <input id="register-password" name="password" type={showPassword ? "text" : "password"} value={formData.password} onChange={handleChange} autoComplete="new-password" placeholder="Create a password" aria-invalid={Boolean(errors.password)} className={`${inputClass("password")} ps-11 pe-12`} />
+                    <button type="button" onClick={() => setShowPassword((visible) => !visible)} aria-label={showPassword ? "Hide password" : "Show password"} className="absolute end-3 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full text-gray-400 transition hover:bg-pink-50 hover:text-pink-500">
                       {showPassword ? <EyeOff size={18} /> : <Eye size={18} />}
                     </button>
                   </div>
@@ -135,9 +135,9 @@ function Register() {
                 <div>
                   <label htmlFor="register-confirm-password" className="text-sm font-semibold text-[#25191d]">Confirm Password</label>
                   <div className="relative mt-2">
-                    <LockKeyhole className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-pink-400" size={18} aria-hidden="true" />
-                    <input id="register-confirm-password" name="confirmPassword" type={showConfirmPassword ? "text" : "password"} value={formData.confirmPassword} onChange={handleChange} autoComplete="new-password" placeholder="Confirm your password" aria-invalid={Boolean(errors.confirmPassword)} className={`${inputClass("confirmPassword")} pl-11 pr-12`} />
-                    <button type="button" onClick={() => setShowConfirmPassword((visible) => !visible)} aria-label={showConfirmPassword ? "Hide confirm password" : "Show confirm password"} className="absolute right-3 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full text-gray-400 transition hover:bg-pink-50 hover:text-pink-500">
+                    <LockKeyhole className="pointer-events-none absolute start-4 top-1/2 -translate-y-1/2 text-pink-400" size={18} aria-hidden="true" />
+                    <input id="register-confirm-password" name="confirmPassword" type={showConfirmPassword ? "text" : "password"} value={formData.confirmPassword} onChange={handleChange} autoComplete="new-password" placeholder="Confirm your password" aria-invalid={Boolean(errors.confirmPassword)} className={`${inputClass("confirmPassword")} ps-11 pe-12`} />
+                    <button type="button" onClick={() => setShowConfirmPassword((visible) => !visible)} aria-label={showConfirmPassword ? "Hide confirm password" : "Show confirm password"} className="absolute end-3 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full text-gray-400 transition hover:bg-pink-50 hover:text-pink-500">
                       {showConfirmPassword ? <EyeOff size={18} /> : <Eye size={18} />}
                     </button>
                   </div>

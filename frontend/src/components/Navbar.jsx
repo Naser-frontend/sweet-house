@@ -204,7 +204,7 @@ function Navbar() {
             />
 
             {favoriteCount > 0 && (
-              <span className="absolute right-0 top-0 flex h-5 min-w-5 items-center justify-center rounded-full bg-pink-500 px-1 text-xs font-bold text-white">
+                <span className="absolute end-0 top-0 flex h-5 min-w-5 items-center justify-center rounded-full bg-pink-500 px-1 text-xs font-bold text-white">
                 {favoriteCount}
               </span>
             )}
@@ -234,7 +234,7 @@ function Navbar() {
             </svg>
 
             {cartCount > 0 && (
-              <span className="absolute right-0 top-0 flex h-5 min-w-5 items-center justify-center rounded-full bg-pink-500 px-1 text-xs font-bold text-white">
+              <span className="absolute end-0 top-0 flex h-5 min-w-5 items-center justify-center rounded-full bg-pink-500 px-1 text-xs font-bold text-white">
                 {cartCount}
               </span>
             )}

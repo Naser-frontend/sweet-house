@@ -253,7 +253,7 @@ function AdminDashboard() {
           </div>
 
           <div className="mt-6 overflow-x-auto rounded-xl border border-pink-100">
-            <table className="w-full min-w-[680px] text-left text-sm">
+            <table className="w-full min-w-[680px] text-start text-sm">
               <thead className="bg-[#fff8fa] text-xs uppercase tracking-[0.12em] text-gray-500">
                 <tr>
                   <th scope="col" className="px-4 py-4 font-bold">Order ID</th>

@@ -58,7 +58,7 @@ function Footer() {
                   <Link
                     key={link.path}
                     to={link.path}
-                    className="group inline-flex items-center gap-2 text-sm text-gray-400 transition duration-300 hover:translate-x-1 hover:text-pink-400"
+                    className="group inline-flex items-center gap-2 text-sm text-gray-400 transition duration-300 hover:translate-x-1 hover:text-pink-400 rtl:hover:-translate-x-1"
                   >
                     <Icon size={16} />
                     {link.name}
@@ -125,14 +125,14 @@ function Footer() {
               {t("footer.shopNow")}
               <ArrowRight
                 size={17}
-                className="transition-transform duration-300 group-hover:translate-x-1"
+                className="transition-transform duration-300 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 rtl:rotate-180"
               />
             </Link>
           </div>
         </div>
 
         {/* Bottom Footer */}
-        <div className="flex flex-col items-center justify-between gap-2 py-5 text-center sm:flex-row sm:gap-3 sm:py-6 sm:text-left">
+        <div className="flex flex-col items-center justify-between gap-2 py-5 text-center sm:flex-row sm:gap-3 sm:py-6 sm:text-start">
           <p className="text-xs leading-6 text-gray-500 sm:text-sm">
             © {new Date().getFullYear()} Shakh-e Nabat. All rights reserved.
           </p>

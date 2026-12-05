@@ -61,7 +61,7 @@ export function CartProvider({ children }) {
       <div
         role="status"
         aria-live="polite"
-        className={`fixed bottom-5 right-5 z-50 rounded-xl bg-pink-500 px-5 py-3 text-sm font-semibold text-white shadow-lg transition duration-300 ${cartNotice ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"}`}
+        className={`fixed bottom-5 end-5 z-50 rounded-xl bg-pink-500 px-5 py-3 text-sm font-semibold text-white shadow-lg transition duration-300 ${cartNotice ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"}`}
       >
         {cartNotice}
       </div>

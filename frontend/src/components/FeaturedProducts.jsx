@@ -19,7 +19,7 @@ function FeaturedProducts() {
               Our most loved treats
             </p>
           </div>
-          <Link to="/products" className="group mt-4 inline-flex w-fit items-center gap-2 text-sm font-bold text-pink-500 transition hover:text-pink-600 sm:absolute sm:bottom-0 sm:right-0 sm:mt-0">
+          <Link to="/products" className="group mt-4 inline-flex w-fit items-center gap-2 text-sm font-bold text-pink-500 transition hover:text-pink-600 sm:absolute sm:bottom-0 sm:end-0 sm:mt-0">
             View All
             <span className="transition-transform duration-300 group-hover:translate-x-1">&rarr;</span>
           </Link>

@@ -193,7 +193,7 @@ function AdminOrders() {
                   onClick={() => setSelectedOrderId(null)}
                   className="inline-flex items-center gap-2 text-sm font-bold text-pink-600 transition hover:text-pink-700 focus:outline-none focus:ring-2 focus:ring-pink-200"
                 >
-                  <ArrowLeft size={17} aria-hidden="true" />
+                  <ArrowLeft size={17} aria-hidden="true" className="rtl:rotate-180" />
                   Back to order list
                 </button>
                 <p className="mt-5 text-xs font-bold uppercase tracking-[0.2em] text-pink-500">
@@ -261,7 +261,7 @@ function AdminOrders() {
                             Qty: {item.quantity} × {item.price.toLocaleString()} AFN
                           </p>
                         </div>
-                        <div className="shrink-0 text-right">
+                  <div className="shrink-0 text-end">
                           <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-gray-400">Line total</p>
                           <p className="mt-1 whitespace-nowrap text-sm font-semibold text-pink-600">
                             {(item.quantity * item.price).toLocaleString()} AFN
@@ -315,14 +315,14 @@ function AdminOrders() {
                   size={18}
                   strokeWidth={2}
                   aria-hidden="true"
-                  className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-pink-400"
+                  className="pointer-events-none absolute start-3 top-1/2 -translate-y-1/2 text-pink-400"
                 />
                 <input
                   type="search"
                   value={searchTerm}
                   onChange={(event) => setSearchTerm(event.target.value)}
                   placeholder="Search orders"
-                  className="w-full rounded-xl border border-pink-100 bg-[#fffafc] py-3 pl-10 pr-3 text-sm text-[#25191d] outline-none transition placeholder:text-gray-400 focus:border-pink-400 focus:ring-2 focus:ring-pink-100"
+                  className="w-full rounded-xl border border-pink-100 bg-[#fffafc] py-3 ps-10 pe-3 text-sm text-[#25191d] outline-none transition placeholder:text-gray-400 focus:border-pink-400 focus:ring-2 focus:ring-pink-100"
                 />
               </label>
 
@@ -354,7 +354,7 @@ function AdminOrders() {
           </div>
 
           <div className="mt-6 overflow-x-auto rounded-xl border border-pink-100">
-            <table className="w-full min-w-[850px] text-left text-sm">
+            <table className="w-full min-w-[850px] text-start text-sm">
               <thead className="bg-[#fff8fa] text-xs uppercase tracking-[0.12em] text-gray-500">
                 <tr>
                   <th scope="col" className="px-4 py-4 font-bold">Order ID</th>
@@ -362,7 +362,7 @@ function AdminOrders() {
                   <th scope="col" className="px-4 py-4 font-bold">Date</th>
                   <th scope="col" className="px-4 py-4 font-bold">Total Amount</th>
                   <th scope="col" className="px-4 py-4 font-bold">Status</th>
-                  <th scope="col" className="px-4 py-4 text-right font-bold">Action</th>
+                  <th scope="col" className="px-4 py-4 text-end font-bold">Action</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-pink-100 bg-white">
@@ -380,7 +380,7 @@ function AdminOrders() {
                           {order.status}
                         </span>
                       </td>
-                      <td className="px-4 py-4 text-right">
+                      <td className="px-4 py-4 text-end">
                         <button
                           type="button"
                           onClick={() => setSelectedOrderId(order.id)}

@@ -38,7 +38,7 @@ function CategorySection() {
                 <h3 className="text-lg font-bold text-[#25191d] transition-colors duration-300 group-hover:text-pink-500 sm:text-xl">{category.name}</h3>
                 <p className="mt-2 min-h-12 text-sm leading-6 text-gray-500">{category.description}</p>
                 <span className="mt-4 inline-flex h-9 w-9 items-center justify-center rounded-full bg-pink-500 text-white transition duration-300 group-hover:scale-110 group-hover:bg-pink-600">
-                  <ArrowRight size={17} aria-hidden="true" />
+                  <ArrowRight size={17} aria-hidden="true" className="rtl:rotate-180" />
                   <span className="sr-only">Explore {category.name}</span>
                 </span>
               </div>

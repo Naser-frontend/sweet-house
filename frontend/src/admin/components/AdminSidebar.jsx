@@ -36,8 +36,8 @@ const linkClass = ({ isActive }) =>
 function AdminSidebar({ isOpen, onClose }) {
   return (
     <aside
-      className={`fixed inset-y-0 left-0 z-[60] flex w-72 max-w-[85vw] flex-col border-r border-pink-100 bg-white shadow-xl transition-transform duration-300 lg:sticky lg:top-0 lg:z-auto lg:h-screen lg:w-64 lg:shrink-0 lg:translate-x-0 lg:shadow-none ${
-        isOpen ? "translate-x-0" : "-translate-x-full"
+      className={`fixed inset-y-0 left-0 z-[60] flex w-72 max-w-[85vw] flex-col border-r border-pink-100 bg-white shadow-xl transition-transform duration-300 rtl:left-auto rtl:right-0 rtl:border-l rtl:border-r-0 lg:sticky lg:top-0 lg:z-auto lg:h-screen lg:w-64 lg:shrink-0 lg:translate-x-0 lg:shadow-none rtl:lg:left-auto rtl:lg:right-auto rtl:lg:border-l-0 rtl:lg:border-r ${
+        isOpen ? "translate-x-0" : "-translate-x-full rtl:translate-x-full"
       }`}
     >
       <div className="flex items-center justify-between px-4 py-5 sm:px-6 lg:block lg:px-6 lg:py-7">

@@ -29,7 +29,7 @@ function NotFound() {
           to="/"
           className="mt-8 inline-flex items-center gap-2 rounded-full bg-pink-500 px-6 py-3 text-sm font-bold text-white shadow-md transition duration-300 hover:-translate-y-0.5 hover:bg-pink-600 hover:shadow-lg"
         >
-          <ArrowLeft size={17} aria-hidden="true" />
+          <ArrowLeft size={17} aria-hidden="true" className="rtl:rotate-180" />
           Back to Home
         </Link>
       </section>
