@@ -73,14 +73,14 @@ function Footer() {
 
             <div className="mt-4 flex flex-col gap-3 text-sm text-gray-400 sm:mt-5 sm:gap-4">
               <a
-                href="mailto:info@sweethouse.com"
+                href="mailto:info@shakhenabat.com"
                 className="group flex items-start gap-3 transition hover:text-pink-400"
               >
                 <Mail
                   size={18}
                   className="mt-0.5 shrink-0 text-pink-400"
                 />
-                <span className="min-w-0 break-words">info@sweethouse.com</span>
+                <span className="min-w-0 break-words">info@shakhenabat.com</span>
               </a>
 
               <a
