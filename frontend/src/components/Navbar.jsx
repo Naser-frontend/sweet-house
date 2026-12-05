@@ -1,9 +1,11 @@
 
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import { Heart } from "lucide-react";
 import { useCart } from "../context/useCart";
 import { useFavorites } from "../context/FavoritesContext";
+import { LANGUAGE_STORAGE_KEY } from "../i18n/index.js";
 import logo from "../assets/logo.png";
 
 const navLinkClass = ({ isActive }) =>
@@ -27,10 +29,46 @@ const mobileActionLinkClass = ({ isActive }) =>
       : "text-gray-700 hover:bg-pink-50 hover:text-pink-500"
   }`;
 
+function LanguageSwitcher({ currentLanguage, onChange }) {
+  return (
+    <div
+      aria-label="Language selector"
+      className="inline-flex items-center rounded-full border border-pink-200 bg-white/70 p-1 text-xs font-bold shadow-sm"
+    >
+      <button
+        type="button"
+        aria-pressed={currentLanguage === "fa"}
+        onClick={() => onChange("fa")}
+        className={`rounded-full px-2.5 py-1 transition sm:px-3 ${
+          currentLanguage === "fa"
+            ? "bg-pink-500 text-white"
+            : "text-gray-600 hover:text-pink-500"
+        }`}
+      >
+        فارسی
+      </button>
+      <button
+        type="button"
+        aria-pressed={currentLanguage === "en"}
+        onClick={() => onChange("en")}
+        className={`rounded-full px-2.5 py-1 transition sm:px-3 ${
+          currentLanguage === "en"
+            ? "bg-pink-500 text-white"
+            : "text-gray-600 hover:text-pink-500"
+        }`}
+      >
+        English
+      </button>
+    </div>
+  );
+}
+
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const { i18n } = useTranslation();
   const { cartItems } = useCart();
   const { favoriteIds } = useFavorites();
+  const currentLanguage = i18n.resolvedLanguage || i18n.language || "fa";
 
   const cartCount = Array.isArray(cartItems)
     ? cartItems.reduce(
@@ -49,6 +87,12 @@ function Navbar() {
 
   function closeMenu() {
     setMenuOpen(false);
+  }
+
+  function handleLanguageChange(language) {
+    i18n.changeLanguage(language);
+    window.localStorage.setItem(LANGUAGE_STORAGE_KEY, language);
+    closeMenu();
   }
 
   return (
@@ -84,6 +128,11 @@ function Navbar() {
 
         {/* Desktop Actions */}
         <div className="hidden shrink-0 items-center gap-4 md:flex">
+          <LanguageSwitcher
+            currentLanguage={currentLanguage}
+            onChange={handleLanguageChange}
+          />
+
           <NavLink
             to="/favorites"
             aria-label={`Favorites, ${favoriteCount} items`}
@@ -248,6 +297,11 @@ function Navbar() {
                 {link.name}
               </NavLink>
             ))}
+
+            <LanguageSwitcher
+              currentLanguage={currentLanguage}
+              onChange={handleLanguageChange}
+            />
 
             <Link
               to="/login"

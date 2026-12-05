@@ -5,16 +5,22 @@ import en from "./locales/en.js";
 import fa from "./locales/fa.js";
 
 export const supportedLanguages = ["fa", "en"];
+export const LANGUAGE_STORAGE_KEY = "shakh-e-nabat-language";
 
 export const getLanguageDirection = (language) =>
   language === "fa" ? "rtl" : "ltr";
+
+const savedLanguage =
+  typeof window !== "undefined"
+    ? window.localStorage.getItem(LANGUAGE_STORAGE_KEY)
+    : null;
 
 i18n.use(initReactI18next).init({
   resources: {
     fa: { translation: fa },
     en: { translation: en },
   },
-  lng: "fa",
+  lng: supportedLanguages.includes(savedLanguage) ? savedLanguage : "fa",
   fallbackLng: "en",
   supportedLngs: supportedLanguages,
   interpolation: {
