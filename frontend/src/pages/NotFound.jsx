@@ -16,7 +16,7 @@ function NotFound() {
         </div>
 
         <p className="mt-6 text-xs font-bold uppercase tracking-[0.25em] text-pink-500 sm:text-sm">
-          Sweet House
+          Shakh-e Nabat
         </p>
         <h1 className="mt-3 text-4xl font-extrabold tracking-tight text-[#25191d] sm:text-6xl">
           Page Not Found

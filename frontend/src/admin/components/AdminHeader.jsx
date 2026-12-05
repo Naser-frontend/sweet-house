@@ -16,7 +16,7 @@ function AdminHeader({ isMenuOpen, onMenuClick }) {
           </button>
           <div className="min-w-0">
             <p className="truncate text-[10px] font-semibold uppercase tracking-[0.16em] text-pink-500 sm:text-xs sm:tracking-[0.2em]">
-              Sweet House Management
+              Shakh-e Nabat Management
             </p>
             <h2 className="mt-1 truncate text-lg font-extrabold text-[#25191d] sm:text-2xl">
               Dashboard

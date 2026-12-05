@@ -22,7 +22,7 @@ function Login() {
               Welcome Back!
             </h1>
             <p className="mt-3 max-w-sm text-sm leading-7 text-gray-600 sm:text-base">
-              Log in to your Sweet House account and keep enjoying your favorite sweet moments.
+              Log in to your Shakh-e Nabat account and keep enjoying your favorite sweet moments.
             </p>
           </div>
         </section>
@@ -39,7 +39,7 @@ function Login() {
             </div>
 
             <div className="mt-8 sm:mt-10">
-              <p className="text-xs font-bold uppercase tracking-[0.25em] text-pink-500">Sweet House Account</p>
+              <p className="text-xs font-bold uppercase tracking-[0.25em] text-pink-500">Shakh-e Nabat Account</p>
               <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-[#25191d] sm:text-4xl">Login to continue</h2>
               <p className="mt-3 text-sm leading-6 text-gray-600">Welcome back! Enter your details to continue.</p>
 
@@ -100,7 +100,7 @@ function Login() {
               </div>
 
               <Link to="/" className="mt-6 inline-flex text-sm font-semibold text-pink-600 transition hover:text-pink-700">
-                Back to Sweet House
+                Back to Shakh-e Nabat
               </Link>
             </div>
           </div>

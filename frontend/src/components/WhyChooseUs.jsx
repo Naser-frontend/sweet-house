@@ -24,7 +24,7 @@ function WhyChooseUs() {
       <div className="mx-auto max-w-7xl">
         <div className="mb-10 text-center sm:mb-12">
           <h2 className="text-3xl font-extrabold tracking-tight text-[#25191d] sm:text-4xl">
-            Why Choose <span className="text-pink-500">Sweet House?</span>
+            Why Choose <span className="text-pink-500">Shakh-e Nabat?</span>
           </h2>
           <p className="mt-2 text-sm text-gray-600 sm:text-base">
             We care about your happiness and satisfaction.

@@ -36,10 +36,10 @@ const frequentlyAskedQuestions = [
   },
   {
     question: "Do you offer delivery?",
-    answer: "Yes, we offer delivery for Sweet House orders. Contact us with your order details and location so we can help arrange it.",
+    answer: "Yes, we offer delivery for Shakh-e Nabat orders. Contact us with your order details and location so we can help arrange it.",
   },
   {
-    question: "How can I contact Sweet House?",
+    question: "How can I contact Shakh-e Nabat?",
     answer: "You can call us at +93 794490787 or email info@sweethouse.com. We are always happy to help.",
   },
   {
@@ -93,7 +93,7 @@ function Contact() {
             <div className="mx-auto mb-8 max-w-2xl text-center sm:mb-10">
               <p className="mb-3 text-xs font-bold uppercase tracking-[0.25em] text-pink-500 sm:text-sm">We&apos;d Love to Hear from You</p>
               <h2 className="text-3xl font-extrabold tracking-tight text-[#25191d] sm:text-4xl">Contact Information</h2>
-              <p className="mt-3 text-sm leading-7 text-gray-600 sm:text-base">Reach out to Sweet House whenever you need a little help or a little more sweetness.</p>
+              <p className="mt-3 text-sm leading-7 text-gray-600 sm:text-base">Reach out to Shakh-e Nabat whenever you need a little help or a little more sweetness.</p>
             </div>
 
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
@@ -128,7 +128,7 @@ function Contact() {
             <div className="mx-auto mb-8 max-w-2xl text-center sm:mb-10">
               <p className="mb-3 text-xs font-bold uppercase tracking-[0.25em] text-pink-500 sm:text-sm">Send Us a Message</p>
               <h2 className="text-3xl font-extrabold tracking-tight text-[#25191d] sm:text-4xl">Let&apos;s Talk Sweets</h2>
-              <p className="mt-3 text-sm leading-7 text-gray-600 sm:text-base">Fill out the form and our Sweet House team will be happy to hear from you.</p>
+              <p className="mt-3 text-sm leading-7 text-gray-600 sm:text-base">Fill out the form and our Shakh-e Nabat team will be happy to hear from you.</p>
             </div>
 
             <form onSubmit={(event) => event.preventDefault()} className="space-y-5">
@@ -177,7 +177,7 @@ function Contact() {
         <section className="bg-[#fff9fb] px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
           <div className="mx-auto max-w-4xl">
             <div className="mx-auto mb-8 max-w-2xl text-center sm:mb-10">
-              <p className="mb-3 text-xs font-bold uppercase tracking-[0.25em] text-pink-500 sm:text-sm">Sweet House Answers</p>
+              <p className="mb-3 text-xs font-bold uppercase tracking-[0.25em] text-pink-500 sm:text-sm">Shakh-e Nabat Answers</p>
               <h2 className="text-3xl font-extrabold tracking-tight text-[#25191d] sm:text-4xl">Frequently Asked Questions</h2>
               <p className="mt-3 text-sm leading-7 text-gray-600 sm:text-base">A few helpful answers before you get in touch with us.</p>
             </div>

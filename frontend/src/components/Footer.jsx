@@ -25,10 +25,10 @@ function Footer() {
         <div className="grid grid-cols-1 gap-8 border-b border-white/10 pb-8 sm:grid-cols-2 sm:gap-10 sm:pb-10 lg:grid-cols-4 lg:gap-12 lg:pb-12">
           {/* Brand */}
           <div className="sm:col-span-2 lg:col-span-1">
-            <Link to="/" className="inline-flex" aria-label="Sweet House Home">
+            <Link to="/" className="inline-flex" aria-label="Shakh-e Nabat Home">
               <img
                 src={logo}
-                alt="Sweet House"
+                alt="Shakh-e Nabat"
                 className="h-12 w-auto object-contain sm:h-14"
               />
             </Link>
@@ -131,7 +131,7 @@ function Footer() {
         {/* Bottom Footer */}
         <div className="flex flex-col items-center justify-between gap-2 py-5 text-center sm:flex-row sm:gap-3 sm:py-6 sm:text-left">
           <p className="text-xs leading-6 text-gray-500 sm:text-sm">
-            © {new Date().getFullYear()} Sweet House. All rights reserved.
+            © {new Date().getFullYear()} Shakh-e Nabat. All rights reserved.
           </p>
         </div>
       </div>

@@ -65,7 +65,7 @@ function Register() {
             />
 
             <h1 className="mt-8 text-2xl font-extrabold tracking-tight text-[#25191d] sm:text-4xl">
-              Join Sweet House!
+              Join Shakh-e Nabat!
             </h1>
             <p className="mt-3 max-w-sm text-sm leading-7 text-gray-600 sm:text-base">
               Create your account and start enjoying more sweet moments with us.
@@ -92,7 +92,7 @@ function Register() {
 
             <div className="mt-8 sm:mt-10">
               <p className="text-xs font-bold uppercase tracking-[0.25em] text-pink-500">
-                Sweet House Account
+                Shakh-e Nabat Account
               </p>
               <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-[#25191d] sm:text-4xl">
                 Create your account

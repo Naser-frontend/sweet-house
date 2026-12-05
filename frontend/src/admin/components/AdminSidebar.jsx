@@ -43,7 +43,7 @@ function AdminSidebar({ isOpen, onClose }) {
       <div className="flex items-center justify-between px-4 py-5 sm:px-6 lg:block lg:px-6 lg:py-7">
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.25em] text-pink-500">
-            Sweet House
+            Shakh-e Nabat
           </p>
           <h1 className="mt-1 text-xl font-extrabold tracking-tight text-[#25191d]">
             Admin Panel

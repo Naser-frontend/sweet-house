@@ -88,10 +88,10 @@ function AdminDashboard() {
             Welcome back
           </p>
           <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-[#25191d] sm:text-4xl lg:text-5xl">
-            Sweet House Admin Dashboard
+            Shakh-e Nabat Admin Dashboard
           </h1>
           <p className="mt-4 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
-            Here is a quick overview of your Sweet House store. These figures are mock data for now.
+            Here is a quick overview of your Shakh-e Nabat store. These figures are mock data for now.
           </p>
         </section>
 

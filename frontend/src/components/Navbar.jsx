@@ -59,11 +59,11 @@ function Navbar() {
           to="/"
           onClick={closeMenu}
           className="shrink-0"
-          aria-label="Sweet House home"
+          aria-label="Shakh-e Nabat home"
         >
           <img
             src={logo}
-            alt="Sweet House"
+            alt="Shakh-e Nabat"
             className="h-10 w-auto max-w-[9.5rem] object-contain sm:h-12 sm:max-w-none lg:h-14"
           />
         </Link>

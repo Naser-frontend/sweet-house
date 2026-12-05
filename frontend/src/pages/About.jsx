@@ -25,7 +25,7 @@ const values = [
   {
     icon: UserRound,
     title: "Customer Care",
-    description: "Your happiness is at the heart of every Sweet House moment.",
+    description: "Your happiness is at the heart of every Shakh-e Nabat moment.",
   },
 ];
 
@@ -42,13 +42,13 @@ function About() {
                 <span className="h-px w-5 bg-pink-500" aria-hidden="true" />
               </div>
               <h1 className="text-3xl font-extrabold leading-[1.08] tracking-tight text-[#25191d] sm:text-5xl lg:text-6xl">
-                Sweet House
+                Shakh-e Nabat
                 <span className="mt-2 block text-pink-500">
                   Our Story <Heart className="mb-1 inline-block" size={34} fill="currentColor" aria-hidden="true" />
                 </span>
               </h1>
               <p className="mx-auto mt-5 max-w-md text-sm leading-7 text-gray-600 sm:text-base lg:mx-0">
-                Welcome to Sweet House! We are passionate about making life sweeter with delicious cakes, cupcakes, cookies and more.
+                Welcome to Shakh-e Nabat! We are passionate about making life sweeter with delicious cakes, cupcakes, cookies and more.
               </p>
               <Link to="/products" className="mt-7 inline-flex items-center gap-3 rounded-full bg-pink-500 px-7 py-3.5 text-sm font-bold text-white shadow-md transition duration-300 hover:-translate-y-0.5 hover:bg-pink-600 hover:shadow-lg">
                 Explore Our Treats <span aria-hidden="true">&rarr;</span>
@@ -68,7 +68,7 @@ function About() {
             <div className="min-w-0 lg:pr-8">
               <p className="text-xs font-bold uppercase tracking-[0.25em] text-pink-500">Our Story</p>
               <h2 className="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-[#25191d] sm:text-4xl lg:text-5xl">Baked with care,<span className="block text-pink-500">shared with love</span></h2>
-              <p className="mt-5 text-sm leading-7 text-gray-600 sm:text-base">Sweet House started with a simple idea: every day feels better with a freshly baked treat. From family celebrations to little everyday joys, we make sweets that bring people together.</p>
+              <p className="mt-5 text-sm leading-7 text-gray-600 sm:text-base">Shakh-e Nabat started with a simple idea: every day feels better with a freshly baked treat. From family celebrations to little everyday joys, we make sweets that bring people together.</p>
               <p className="mt-3 text-sm leading-7 text-gray-600 sm:text-base">We choose quality ingredients, bake with patience, and add a little creativity to every cake, cupcake, cookie, and chocolate we make.</p>
               <Link to="/products" className="mt-6 inline-flex items-center gap-2 font-bold text-pink-600 transition hover:text-pink-700">Discover our collection <span aria-hidden="true">&rarr;</span></Link>
             </div>
@@ -100,8 +100,8 @@ function About() {
         <section className="px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
           <div className="mx-auto max-w-7xl rounded-3xl border border-pink-100 bg-gradient-to-br from-[#fff7fa] via-[#fff0f5] to-[#ffe0ed] p-6 shadow-[0_12px_32px_rgba(236,72,153,0.1)] sm:p-8 lg:p-12">
             <div className="max-w-4xl">
-              <p className="text-xs font-bold uppercase tracking-[0.25em] text-pink-500">The Sweet House Difference</p>
-              <h2 className="mt-3 text-3xl font-extrabold leading-tight text-[#25191d] sm:text-4xl">What Makes Sweet House Special?</h2>
+              <p className="text-xs font-bold uppercase tracking-[0.25em] text-pink-500">The Shakh-e Nabat Difference</p>
+              <h2 className="mt-3 text-3xl font-extrabold leading-tight text-[#25191d] sm:text-4xl">What Makes Shakh-e Nabat Special?</h2>
               <p className="mt-4 max-w-3xl text-sm leading-7 text-gray-600 sm:text-base">We turn simple ingredients into joyful experiences by combining thoughtful recipes, careful preparation, and a genuine love for the people we serve.</p>
             </div>
             <div className="mt-7 grid gap-3 text-sm font-semibold text-[#25191d] sm:grid-cols-2">
