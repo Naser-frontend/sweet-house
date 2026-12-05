@@ -30,9 +30,11 @@ const mobileActionLinkClass = ({ isActive }) =>
   }`;
 
 function LanguageSwitcher({ currentLanguage, onChange }) {
+  const { t } = useTranslation();
+
   return (
     <div
-      aria-label="Language selector"
+      aria-label={t("navbar.languageSelector")}
       className="inline-flex items-center rounded-full border border-pink-200 bg-white/70 p-1 text-xs font-bold shadow-sm"
     >
       <button
@@ -79,10 +81,10 @@ function Navbar() {
   const favoriteCount = favoriteIds.length;
 
   const links = [
-    { name: "Home", path: "/" },
-    { name: "Products", path: "/products" },
-    { name: "About", path: "/about" },
-    { name: "Contact", path: "/contact" },
+    { name: i18n.t("navbar.links.home"), path: "/" },
+    { name: i18n.t("navbar.links.products"), path: "/products" },
+    { name: i18n.t("navbar.links.about"), path: "/about" },
+    { name: i18n.t("navbar.links.contact"), path: "/contact" },
   ];
 
   function closeMenu() {
@@ -103,11 +105,11 @@ function Navbar() {
           to="/"
           onClick={closeMenu}
           className="shrink-0"
-          aria-label="Shakh-e Nabat home"
+          aria-label={i18n.t("navbar.brandHomeAria")}
         >
           <img
             src={logo}
-            alt="Shakh-e Nabat"
+            alt={i18n.t("navbar.brandName")}
             className="h-10 w-auto max-w-[9.5rem] object-contain sm:h-12 sm:max-w-none lg:h-14"
           />
         </Link>
@@ -135,7 +137,7 @@ function Navbar() {
 
           <NavLink
             to="/favorites"
-            aria-label={`Favorites, ${favoriteCount} items`}
+            aria-label={i18n.t("navbar.favoritesAria", { count: favoriteCount })}
             className={actionLinkClass}
           >
             <Heart
@@ -143,7 +145,7 @@ function Navbar() {
               size={20}
               fill={favoriteCount > 0 ? "currentColor" : "none"}
             />
-            Favorites
+            {i18n.t("navbar.favorites")}
 
             {favoriteCount > 0 && (
               <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-pink-500 px-1 text-xs font-bold text-white">
@@ -172,7 +174,7 @@ function Navbar() {
               <circle cx="10" cy="20" r="1" />
               <circle cx="18" cy="20" r="1" />
             </svg>
-            Cart
+            {i18n.t("navbar.cart")}
 
             {cartCount > 0 && (
               <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-pink-500 px-1 text-xs font-bold text-white">
@@ -185,7 +187,7 @@ function Navbar() {
             to="/login"
             className="rounded-full bg-pink-500 px-6 py-2.5 text-sm font-bold text-white shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-pink-600 hover:shadow-md"
           >
-            Login
+            {i18n.t("navbar.login")}
           </Link>
         </div>
 
@@ -193,7 +195,7 @@ function Navbar() {
         <div className="flex items-center gap-1.5 sm:gap-3 md:hidden">
           <NavLink
             to="/favorites"
-            aria-label={`Favorites, ${favoriteCount} items`}
+            aria-label={i18n.t("navbar.favoritesAria", { count: favoriteCount })}
             onClick={closeMenu}
             className={(navLink) => `${mobileActionLinkClass(navLink)} sm:h-10 sm:w-10`}
           >
@@ -212,7 +214,7 @@ function Navbar() {
 
           <NavLink
             to="/cart"
-            aria-label={`Shopping cart, ${cartCount} items`}
+            aria-label={i18n.t("navbar.cartAria", { count: cartCount })}
             onClick={closeMenu}
             className={(navLink) => `${mobileActionLinkClass(navLink)} sm:h-10 sm:w-10`}
           >
@@ -242,7 +244,7 @@ function Navbar() {
 
           <button
             type="button"
-            aria-label={menuOpen ? "Close menu" : "Open menu"}
+            aria-label={menuOpen ? i18n.t("navbar.closeMenu") : i18n.t("navbar.openMenu")}
             aria-expanded={menuOpen}
             onClick={() => setMenuOpen((open) => !open)}
             className="flex h-9 w-9 items-center justify-center rounded-full text-gray-800 transition hover:bg-pink-50 hover:text-pink-500 sm:h-10 sm:w-10"
@@ -308,7 +310,7 @@ function Navbar() {
               onClick={closeMenu}
               className="w-full rounded-full bg-pink-500 px-5 py-3 text-center text-sm font-bold text-white transition hover:bg-pink-600"
             >
-              Login
+              {i18n.t("navbar.login")}
             </Link>
           </div>
         </div>

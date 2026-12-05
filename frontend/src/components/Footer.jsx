@@ -28,17 +28,16 @@ function Footer() {
         <div className="grid grid-cols-1 gap-8 border-b border-white/10 pb-8 sm:grid-cols-2 sm:gap-10 sm:pb-10 lg:grid-cols-4 lg:gap-12 lg:pb-12">
           {/* Brand */}
           <div className="sm:col-span-2 lg:col-span-1">
-            <Link to="/" className="inline-flex" aria-label="Shakh-e Nabat Home">
+            <Link to="/" className="inline-flex" aria-label={t("navbar.brandHomeAria")}>
               <img
                 src={logo}
-                alt="Shakh-e Nabat"
+                alt={t("navbar.brandName")}
                 className="h-12 w-auto object-contain sm:h-14"
               />
             </Link>
 
             <p className="mt-4 max-w-sm text-sm leading-7 text-gray-400 sm:mt-5">
-              Making every moment a little sweeter with delicious cakes,
-              cookies, candies, and chocolates made with love.
+              {t("footer.description")}
             </p>
 
            
@@ -102,7 +101,7 @@ function Footer() {
                   size={18}
                   className="mt-0.5 shrink-0 text-pink-400"
                 />
-                <span className="min-w-0 break-words">Herat, Afghanistan</span>
+                <span className="min-w-0 break-words">{t("footer.location")}</span>
               </div>
             </div>
           </div>
@@ -114,8 +113,7 @@ function Footer() {
             </h3>
 
             <p className="mt-4 text-sm leading-7 text-gray-400 sm:mt-5">
-              Find your favorite treats and make your special moments even
-              sweeter.
+              {t("footer.shoppingMessage")}
             </p>
 
             <Link
@@ -134,7 +132,7 @@ function Footer() {
         {/* Bottom Footer */}
         <div className="flex flex-col items-center justify-between gap-2 py-5 text-center sm:flex-row sm:gap-3 sm:py-6 sm:text-start">
           <p className="text-xs leading-6 text-gray-500 sm:text-sm">
-            © {new Date().getFullYear()} Shakh-e Nabat. All rights reserved.
+            {t("footer.copyright", { year: new Date().getFullYear() })}
           </p>
         </div>
       </div>
