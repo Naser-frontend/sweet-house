@@ -1,33 +1,33 @@
-import { Award, Leaf, Truck } from "lucide-react";
+import { Award, Heart, Leaf } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 const features = [
   {
+    key: "fresh",
     icon: Leaf,
-    title: "Fresh Products",
-    description: "We prepare our sweets with fresh and quality ingredients.",
   },
   {
+    key: "quality",
     icon: Award,
-    title: "High Quality",
-    description: "We care about the quality and taste of every product.",
   },
   {
-    icon: Truck,
-    title: "Fast Delivery",
-    description: "We deliver your orders quickly and safely.",
+    key: "care",
+    icon: Heart,
   },
 ];
 
 function WhyChooseUs() {
+  const { t } = useTranslation();
+
   return (
     <section className="bg-[#fff8fa] px-4 py-12 sm:px-8 sm:py-20 lg:px-10">
       <div className="mx-auto max-w-7xl">
         <div className="mb-10 text-center sm:mb-12">
           <h2 className="text-3xl font-extrabold tracking-tight text-[#25191d] sm:text-4xl">
-            Why Choose <span className="text-pink-500">Shakh-e Nabat?</span>
+            {t("home.whyChoose.titleLine1")} <span className="text-pink-500">{t("home.whyChoose.titleLine2")}</span>
           </h2>
           <p className="mt-2 text-sm text-gray-600 sm:text-base">
-            We care about your happiness and satisfaction.
+            {t("home.whyChoose.description")}
           </p>
         </div>
 
@@ -51,10 +51,10 @@ function WhyChooseUs() {
                   className="text-pink-500"
                 />
                 <h3 className="mt-5 text-lg font-bold text-[#25191d] sm:text-xl">
-                  {feature.title}
+                  {t(`home.whyChoose.items.${feature.key}.title`)}
                 </h3>
                 <p className="mt-2 max-w-xs text-sm leading-6 text-gray-600 sm:text-base sm:leading-7">
-                  {feature.description}
+                  {t(`home.whyChoose.items.${feature.key}.description`)}
                 </p>
               </div>
             );

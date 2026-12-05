@@ -3,10 +3,12 @@ import { Heart } from "lucide-react";
 import { useCart } from "../context/useCart";
 import { useFavorites } from "../context/FavoritesContext";
 
-function ProductCard({ product }) {
+function ProductCard({ product, localizedContent, labels }) {
   const { addToCart } = useCart();
   const { toggleFavorite, isFavorite } = useFavorites();
   const { id, name, description, price, image } = product;
+  const displayName = localizedContent?.name || name;
+  const displayDescription = localizedContent?.description || description;
   const favorite = isFavorite(id);
 
   return (
@@ -15,19 +17,21 @@ function ProductCard({ product }) {
         {image ? (
           <img
             src={image}
-            alt={name}
+            alt={displayName}
             loading="lazy"
             className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
           />
         ) : (
           <div className="flex h-full items-center justify-center text-sm text-pink-500">
-            Image unavailable
+            {labels?.imageUnavailable || "Image unavailable"}
           </div>
         )}
 
         <button
           type="button"
-          aria-label={favorite ? `Remove ${name} from favorites` : `Add ${name} to favorites`}
+          aria-label={favorite
+            ? labels?.removeFavorite?.(displayName) || `Remove ${displayName} from favorites`
+            : labels?.addFavorite?.(displayName) || `Add ${displayName} to favorites`}
           aria-pressed={favorite}
           onClick={() => toggleFavorite(id)}
           className={`absolute end-3 top-3 flex h-9 w-9 items-center justify-center rounded-full shadow-md transition ${favorite ? "bg-pink-500 text-white" : "bg-white text-pink-500 hover:bg-pink-500 hover:text-white"}`}
@@ -46,11 +50,11 @@ function ProductCard({ product }) {
           to={`/products/${id}`}
           className="mt-2 line-clamp-1 text-sm font-bold text-gray-900 transition hover:text-pink-500 sm:text-base"
         >
-          {name}
+          {displayName}
         </Link>
 
         <p className="mt-2 line-clamp-2 min-h-10 text-xs leading-5 text-gray-500 sm:text-sm">
-          {description}
+          {displayDescription}
         </p>
 
         <div className="mt-auto flex items-center justify-between gap-2 pt-3">
@@ -63,7 +67,7 @@ function ProductCard({ product }) {
             onClick={() => addToCart({ ...product, quantity: 1 })}
             className="rounded-full bg-pink-500 px-3 py-2 text-xs font-semibold text-white transition hover:bg-pink-600 sm:px-4"
           >
-            Add to Cart
+            {labels?.addToCart || "Add to Cart"}
           </button>
         </div>
       </div>
