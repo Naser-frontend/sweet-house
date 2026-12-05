@@ -6,7 +6,7 @@ import products from "../../data/products";
 const statistics = [
   {
     label: "Total Sales",
-    value: "125,000 AFN",
+    value: "؋ 125,000",
     icon: TrendingUp,
     detail: "Mock sales overview",
   },
@@ -143,7 +143,7 @@ function AdminDashboard() {
               <svg
                 viewBox={`0 0 ${chartWidth} ${chartHeight}`}
                 role="img"
-                aria-label="Monthly sales chart in AFN for the last six months"
+                aria-label="Monthly sales chart in Afghan afghanis for the last six months"
                 className="h-56 w-full sm:h-64"
                 preserveAspectRatio="none"
               >
@@ -198,7 +198,7 @@ function AdminDashboard() {
               {salesData.map((item) => (
                 <div key={item.month} className="rounded-xl border border-pink-100 bg-[#fffafc] px-3 py-2.5">
                   <p className="text-xs font-semibold text-gray-500">{item.month}</p>
-                  <p className="mt-1 text-sm font-bold text-[#25191d]">{item.value.toLocaleString()} AFN</p>
+                  <p className="mt-1 text-sm font-bold text-[#25191d]">؋ {item.value.toLocaleString()}</p>
                 </div>
               ))}
             </div>
@@ -269,7 +269,7 @@ function AdminDashboard() {
                     <td className="whitespace-nowrap px-4 py-4 font-bold text-[#25191d]">{order.id}</td>
                     <td className="whitespace-nowrap px-4 py-4">{order.customer}</td>
                     <td className="whitespace-nowrap px-4 py-4">{order.date}</td>
-                    <td className="whitespace-nowrap px-4 py-4 font-semibold text-pink-600">{order.total.toLocaleString()} AFN</td>
+                    <td className="whitespace-nowrap px-4 py-4 font-semibold text-pink-600">؋ {order.total.toLocaleString()}</td>
                     <td className="px-4 py-4">
                       <span className={`inline-flex rounded-full px-3 py-1.5 text-xs font-bold ${statusClasses[order.status]}`}>
                         {order.status}

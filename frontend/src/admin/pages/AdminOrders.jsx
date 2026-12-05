@@ -258,13 +258,13 @@ function AdminOrders() {
                         <div className="min-w-0">
                           <p className="break-words font-bold text-[#25191d]">{item.name}</p>
                           <p className="mt-1 text-sm text-gray-500">
-                            Qty: {item.quantity} × {item.price.toLocaleString()} AFN
+                            Qty: {item.quantity} × ؋ {item.price.toLocaleString()}
                           </p>
                         </div>
                   <div className="shrink-0 text-end">
                           <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-gray-400">Line total</p>
                           <p className="mt-1 whitespace-nowrap text-sm font-semibold text-pink-600">
-                            {(item.quantity * item.price).toLocaleString()} AFN
+                            ؋ {(item.quantity * item.price).toLocaleString()}
                           </p>
                         </div>
                       </div>
@@ -279,16 +279,16 @@ function AdminOrders() {
                 <div className="mt-6 space-y-3 text-sm">
                   <div className="flex justify-between gap-4 text-gray-600">
                     <span>Subtotal</span>
-                    <span className="font-semibold text-[#25191d]">{selectedSubtotal.toLocaleString()} AFN</span>
+                    <span className="font-semibold text-[#25191d]">؋ {selectedSubtotal.toLocaleString()}</span>
                   </div>
                   <div className="flex justify-between gap-4 text-gray-600">
                     <span>Delivery Fee</span>
-                    <span className="font-semibold text-[#25191d]">{selectedOrder.deliveryFee.toLocaleString()} AFN</span>
+                    <span className="font-semibold text-[#25191d]">؋ {selectedOrder.deliveryFee.toLocaleString()}</span>
                   </div>
                   <div className="border-t border-pink-200 pt-4">
                     <div className="flex justify-between gap-4 text-base font-extrabold text-[#25191d]">
                       <span>Total Amount</span>
-                      <span className="text-pink-600">{selectedOrder.total.toLocaleString()} AFN</span>
+                      <span className="text-pink-600">؋ {selectedOrder.total.toLocaleString()}</span>
                     </div>
                   </div>
                 </div>
@@ -373,7 +373,7 @@ function AdminOrders() {
                       <td className="whitespace-nowrap px-4 py-4">{order.customer}</td>
                       <td className="whitespace-nowrap px-4 py-4">{order.date}</td>
                       <td className="whitespace-nowrap px-4 py-4 font-semibold text-pink-600">
-                        {order.total.toLocaleString()} AFN
+                        ؋ {order.total.toLocaleString()}
                       </td>
                       <td className="px-4 py-4">
                         <span className={`inline-flex whitespace-nowrap rounded-full px-3 py-1.5 text-xs font-bold ${statusClasses[order.status]}`}>

@@ -72,7 +72,7 @@ function Cart() {
                       {item.name}
                     </h2>
                     <p className="mt-1 text-sm text-gray-500">
-                      ${item.price.toFixed(2)} per item
+                      ؋ {item.price.toLocaleString()} per item
                     </p>
                   </div>
 
@@ -107,7 +107,7 @@ function Cart() {
                     </div>
 
                     <p className="min-w-[4rem] text-end text-base font-extrabold text-pink-500">
-                      ${(item.price * item.quantity).toFixed(2)}
+                      ؋ {(item.price * item.quantity).toLocaleString()}
                     </p>
 
                     <button
@@ -134,7 +134,7 @@ function Cart() {
                 </div>
                 <div className="flex items-center justify-between">
                   <span>Subtotal</span>
-                  <span>${cartTotal.toFixed(2)}</span>
+                  <span>؋ {cartTotal.toLocaleString()}</span>
                 </div>
                 <div className="flex items-center justify-between">
                   <span>Delivery</span>
@@ -143,7 +143,7 @@ function Cart() {
                 <div className="flex items-center justify-between border-t border-pink-100 pt-4 text-base font-bold text-[#25191d]">
                   <span>Total</span>
                   <span className="text-xl text-pink-500">
-                    ${cartTotal.toFixed(2)}
+                    ؋ {cartTotal.toLocaleString()}
                   </span>
                 </div>
               </div>

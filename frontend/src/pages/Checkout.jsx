@@ -158,7 +158,7 @@ function Checkout() {
                         <p className="mt-1 text-xs text-gray-500">Qty: {item.quantity}</p>
                       </div>
                       <p className="shrink-0 text-xs font-bold text-pink-600 sm:text-sm">
-                        ${(item.price * item.quantity).toFixed(2)}
+                        ؋ {(item.price * item.quantity).toLocaleString()}
                       </p>
                     </div>
                   ))}
@@ -173,7 +173,7 @@ function Checkout() {
               <div className="rounded-2xl border border-pink-100 bg-white/80 p-4 text-sm text-gray-600">
                 <div className="flex items-center justify-between gap-3">
                   <span className="min-w-0">Subtotal</span>
-                  <span className="shrink-0 font-semibold text-[#25191d]">${subtotal.toFixed(2)}</span>
+                  <span className="shrink-0 font-semibold text-[#25191d]">؋ {subtotal.toLocaleString()}</span>
                 </div>
                 <div className="mt-3 flex items-center justify-between gap-3">
                   <span className="min-w-0">Delivery Fee</span>
@@ -181,7 +181,7 @@ function Checkout() {
                 </div>
                 <div className="mt-4 flex items-center justify-between gap-3 border-t border-pink-100 pt-4 text-base font-bold text-[#25191d]">
                   <span className="min-w-0">Final Total</span>
-                  <span className="shrink-0 text-lg text-pink-600 sm:text-xl">${finalTotal.toFixed(2)}</span>
+                  <span className="shrink-0 text-lg text-pink-600 sm:text-xl">؋ {finalTotal.toLocaleString()}</span>
                 </div>
               </div>
 

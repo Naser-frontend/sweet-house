@@ -48,7 +48,7 @@ function ProductDetails() {
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-pink-500">Sweet Collection</p>
             <h1 className="mt-2 break-words text-2xl font-extrabold leading-tight text-[#25191d] sm:text-4xl">{product.name}</h1>
             <div className="mt-3 flex flex-wrap items-center gap-2"><span className="text-base tracking-wide text-amber-400">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span className="text-sm text-gray-500">5.0 (12 reviews)</span></div>
-            <p className="mt-4 text-2xl font-extrabold text-pink-600">${product.price.toFixed(2)}</p>
+            <p className="mt-4 text-2xl font-extrabold text-pink-600">؋ {product.price.toLocaleString()}</p>
             <p className="mt-4 max-w-xl text-sm leading-6 text-gray-600">{product.description}</p>
             <div className="my-6 border-t border-pink-100" />
             <div className="flex flex-wrap items-center gap-3 sm:gap-4"><p className="text-sm font-bold text-gray-900">Quantity</p><div className="flex w-fit items-center overflow-hidden rounded-full border border-pink-100">
@@ -56,7 +56,7 @@ function ProductDetails() {
               <span className="flex h-10 w-12 items-center justify-center border-x border-pink-100 text-sm font-bold text-gray-900">{quantity}</span>
               <button type="button" onClick={() => setQuantity((current) => current + 1)} aria-label="Increase quantity" className="flex h-10 w-10 items-center justify-center text-gray-700 transition hover:bg-pink-50 hover:text-pink-600"><Plus size={17} /></button>
             </div></div>
-            <div className="mt-5 flex items-center justify-between rounded-xl bg-pink-50 px-4 py-3"><span className="text-sm font-medium text-gray-600">Total Price</span><span className="text-lg font-extrabold text-pink-600">${(product.price * quantity).toFixed(2)}</span></div>
+            <div className="mt-5 flex items-center justify-between rounded-xl bg-pink-50 px-4 py-3"><span className="text-sm font-medium text-gray-600">Total Price</span><span className="text-lg font-extrabold text-pink-600">؋ {(product.price * quantity).toLocaleString()}</span></div>
             <button type="button" onClick={addProductToCart} className="mt-5 w-full rounded-full bg-pink-500 px-6 py-3.5 font-bold text-white shadow-sm transition hover:bg-pink-600 hover:shadow-md">Add to Cart</button>
             <div className="mt-6 grid grid-cols-3 border-t border-pink-100 pt-5 text-center text-[9px] font-medium leading-4 text-gray-500 sm:text-xs">
               <div className="flex flex-col items-center gap-2"><BadgeCheck size={17} className="text-pink-500" />Fresh ingredients</div>
@@ -66,7 +66,7 @@ function ProductDetails() {
           </div>
         </section>
 
-        {relatedProducts.length > 0 && <section className="mt-12 sm:mt-14"><div className="mb-6"><p className="text-xs font-bold uppercase tracking-[0.2em] text-pink-500">You may also like</p><h2 className="mt-2 text-2xl font-extrabold text-gray-900 sm:text-3xl">Related Products</h2></div><div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">{relatedProducts.map((item) => <Link key={item.id} to={`/products/${item.id}`} className="group min-w-0 overflow-hidden rounded-2xl border border-pink-50 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-md"><div className="h-44 overflow-hidden bg-pink-50 sm:h-48"><img src={item.image} alt={item.name} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" /></div><div className="flex min-w-0 items-center justify-between gap-3 p-4"><div className="min-w-0"><h3 className="truncate font-bold text-gray-900 transition group-hover:text-pink-600">{item.name}</h3><p className="mt-1 text-sm text-gray-500">{item.category}</p></div><span className="shrink-0 font-extrabold text-pink-600">${item.price.toFixed(2)}</span></div></Link>)}</div></section>}
+        {relatedProducts.length > 0 && <section className="mt-12 sm:mt-14"><div className="mb-6"><p className="text-xs font-bold uppercase tracking-[0.2em] text-pink-500">You may also like</p><h2 className="mt-2 text-2xl font-extrabold text-gray-900 sm:text-3xl">Related Products</h2></div><div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">{relatedProducts.map((item) => <Link key={item.id} to={`/products/${item.id}`} className="group min-w-0 overflow-hidden rounded-2xl border border-pink-50 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-md"><div className="h-44 overflow-hidden bg-pink-50 sm:h-48"><img src={item.image} alt={item.name} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" /></div><div className="flex min-w-0 items-center justify-between gap-3 p-4"><div className="min-w-0"><h3 className="truncate font-bold text-gray-900 transition group-hover:text-pink-600">{item.name}</h3><p className="mt-1 text-sm text-gray-500">{item.category}</p></div><span className="shrink-0 font-extrabold text-pink-600">؋ {item.price.toLocaleString()}</span></div></Link>)}</div></section>}
       </div>
     </main>
   );

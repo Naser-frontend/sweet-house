@@ -6,10 +6,10 @@ import ProductCard from "../components/ProductCard";
 
 const categories = ["All", "Cakes", "Cookies", "Candy", "Chocolate"];
 const priceRanges = [
-  { label: "Under $10" },
-  { label: "$10 - $20" },
-  { label: "$20 - $30" },
-  { label: "Over $30" },
+  { label: "Under ؋ 1,000" },
+  { label: "؋ 1,000 - ؋ 2,000" },
+  { label: "؋ 2,000 - ؋ 3,000" },
+  { label: "Over ؋ 3,000" },
 ];
 
 function Products() {
@@ -59,14 +59,14 @@ function Products() {
 
   function matchesPrice(price, range) {
     switch (range) {
-      case "Under $10":
-        return price < 10;
-      case "$10 - $20":
-        return price >= 10 && price <= 20;
-      case "$20 - $30":
-        return price > 20 && price <= 30;
-      case "Over $30":
-        return price > 30;
+      case "Under ؋ 1,000":
+        return price < 1000;
+      case "؋ 1,000 - ؋ 2,000":
+        return price >= 1000 && price <= 2000;
+      case "؋ 2,000 - ؋ 3,000":
+        return price > 2000 && price <= 3000;
+      case "Over ؋ 3,000":
+        return price > 3000;
       default:
         return true;
     }

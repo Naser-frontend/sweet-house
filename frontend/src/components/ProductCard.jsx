@@ -59,7 +59,7 @@ function ProductCard({ product, localizedContent, labels }) {
 
         <div className="mt-auto flex items-center justify-between gap-2 pt-3">
           <span className="shrink-0 text-base font-extrabold text-pink-500 sm:text-lg">
-            ${price.toFixed(2)}
+            ؋ {price.toLocaleString()}
           </span>
 
           <button

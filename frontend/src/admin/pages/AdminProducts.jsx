@@ -238,7 +238,7 @@ function AdminProducts() {
 
               <div>
                 <label htmlFor="product-price" className="text-sm font-semibold text-[#25191d]">
-                  Price (AFN)
+                  Price (؋)
                 </label>
                 <input
                   id="product-price"
@@ -438,7 +438,7 @@ function AdminProducts() {
                         </td>
                         <td className="whitespace-nowrap px-4 py-4">{product.category}</td>
                         <td className="whitespace-nowrap px-4 py-4 font-semibold text-pink-600">
-                          {product.price.toLocaleString()} AFN
+                          ؋ {product.price.toLocaleString()}
                         </td>
                         <td className="whitespace-nowrap px-4 py-4">{product.stock} units</td>
                         <td className="px-4 py-4">
