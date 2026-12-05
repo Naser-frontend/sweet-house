@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import {
   House,
   ShoppingBag,
@@ -11,11 +12,13 @@ import {
 import logo from "../assets/logo.png";
 
 function Footer() {
+  const { t } = useTranslation();
+
   const quickLinks = [
-    { name: "Home", path: "/", icon: House },
-    { name: "Products", path: "/products", icon: ShoppingBag },
-    { name: "About", path: "/about", icon: Info },
-    { name: "Contact", path: "/contact", icon: Mail },
+    { name: t("footer.links.home"), path: "/", icon: House },
+    { name: t("footer.links.products"), path: "/products", icon: ShoppingBag },
+    { name: t("footer.links.about"), path: "/about", icon: Info },
+    { name: t("footer.links.contact"), path: "/contact", icon: Mail },
   ];
 
   return (
@@ -44,7 +47,7 @@ function Footer() {
           {/* Quick Links */}
           <div>
             <h3 className="text-base font-bold sm:text-lg">
-              Quick Links
+              {t("footer.quickLinks")}
             </h3>
 
             <div className="mt-4 flex flex-col items-start gap-3 sm:mt-5 sm:gap-4">
@@ -68,7 +71,7 @@ function Footer() {
           {/* Contact */}
           <div>
             <h3 className="text-base font-bold sm:text-lg">
-              Contact Us
+              {t("footer.contactUs")}
             </h3>
 
             <div className="mt-4 flex flex-col gap-3 text-sm text-gray-400 sm:mt-5 sm:gap-4">
@@ -107,7 +110,7 @@ function Footer() {
           {/* Shopping Message */}
           <div>
             <h3 className="text-base font-bold sm:text-lg">
-              Sweet Moments
+              {t("footer.sweetMoments")}
             </h3>
 
             <p className="mt-4 text-sm leading-7 text-gray-400 sm:mt-5">
@@ -119,7 +122,7 @@ function Footer() {
               to="/products"
               className="group mt-4 inline-flex items-center gap-2 rounded-full bg-pink-500 px-5 py-3 text-sm font-bold text-white transition duration-300 hover:bg-pink-600 hover:shadow-lg hover:shadow-pink-500/20 sm:mt-5"
             >
-              Shop Now
+              {t("footer.shopNow")}
               <ArrowRight
                 size={17}
                 className="transition-transform duration-300 group-hover:translate-x-1"

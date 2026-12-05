@@ -4,6 +4,18 @@ const en = {
   buttons: {
     home: "Home",
   },
+  footer: {
+    quickLinks: "Quick Links",
+    contactUs: "Contact Us",
+    sweetMoments: "Sweet Moments",
+    shopNow: "Shop Now",
+    links: {
+      home: "Home",
+      products: "Products",
+      about: "About",
+      contact: "Contact",
+    },
+  },
 };
 
 export default en;
