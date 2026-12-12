@@ -14,7 +14,7 @@ function HeroSection() {
             <span className="mx-2">&bull;</span> {t("home.hero.eyebrow.always")}
           </p>
 
-          <h1 className="text-4xl font-extrabold leading-[1.12] tracking-tight text-[#25191d] sm:text-5xl lg:text-6xl">
+          <h1 className="font-lalezar text-4xl font-normal leading-[1.12] tracking-tight text-[#25191d] sm:text-5xl lg:text-6xl">
             {t("home.hero.titleLine1")}
             <span className="mt-1 block text-pink-500">
               {t("home.hero.titleLine2")} <span className="font-medium">&#9825;</span>

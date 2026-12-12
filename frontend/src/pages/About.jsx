@@ -41,7 +41,7 @@ function About() {
                 About Us
                 <span className="h-px w-5 bg-pink-500" aria-hidden="true" />
               </div>
-              <h1 className="text-3xl font-extrabold leading-[1.08] tracking-tight text-[#25191d] sm:text-5xl lg:text-6xl">
+              <h1 className="font-lalezar text-3xl font-normal leading-[1.08] tracking-tight text-[#25191d] sm:text-5xl lg:text-6xl">
                 Shakh-e Nabat
                 <span className="mt-2 block text-pink-500">
                   Our Story <Heart className="mb-1 inline-block" size={34} fill="currentColor" aria-hidden="true" />
@@ -117,7 +117,7 @@ function About() {
           <div className="mx-auto grid max-w-7xl overflow-hidden rounded-3xl border border-pink-100 bg-gradient-to-br from-[#fff0f5] via-[#ffd9e8] to-[#ffb9d6] shadow-[0_14px_34px_rgba(236,72,153,0.12)] md:grid-cols-[1.05fr_0.95fr] md:items-center">
             <div className="p-7 sm:p-10 lg:p-12">
               <p className="text-xs font-bold uppercase tracking-[0.25em] text-pink-700">Make your day sweeter</p>
-              <h2 className="mt-3 max-w-xl text-3xl font-extrabold leading-tight tracking-tight text-[#25191d] sm:text-4xl lg:text-[2.65rem]">Life is Better with Sweets</h2>
+              <h2 className="font-lalezar mt-3 max-w-xl text-3xl font-normal leading-tight tracking-tight text-[#25191d] sm:text-4xl lg:text-[2.65rem]">Life is Better with Sweets</h2>
               <p className="mt-3 max-w-md text-sm leading-6 text-[#5c3948] sm:text-base">Find a delicious favorite for yourself or share a little happiness with someone special.</p>
               <Link to="/products" className="mt-6 inline-flex items-center gap-2 rounded-full bg-pink-500 px-6 py-3 text-sm font-bold text-white shadow-md transition duration-300 hover:-translate-y-0.5 hover:bg-pink-600 hover:shadow-lg">Explore Our Products <span aria-hidden="true">&rarr;</span></Link>
             </div>
