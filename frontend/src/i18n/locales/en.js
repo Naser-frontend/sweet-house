@@ -184,6 +184,126 @@ const en = {
     relatedEyebrow: "You may also like",
     relatedTitle: "Related Products",
   },
+  about: {
+    brandName: "Shakh-e Nabat",
+    hero: {
+      eyebrow: "About Us",
+      title: "Our Story",
+      description: "Welcome to Shakh-e Nabat! We are passionate about making life sweeter with delicious cakes, cupcakes, cookies, and more.",
+      button: "Explore Our Treats",
+      imageAlt: "Strawberry chocolate drip cake",
+    },
+    story: {
+      eyebrow: "Our Story",
+      titleLine1: "Baked with care,",
+      titleLine2: "shared with love",
+      paragraph1: "Shakh-e Nabat started with a simple idea: every day feels better with a freshly baked treat. From family celebrations to little everyday joys, we make sweets that bring people together.",
+      paragraph2: "We choose quality ingredients, bake with patience, and add a little creativity to every cake, cupcake, cookie, and chocolate we make.",
+      button: "Discover our collection",
+      imageAlt: "Pink and chocolate cupcakes",
+    },
+    values: {
+      eyebrow: "What We Believe In",
+      titlePrefix: "Our",
+      titleAccent: "Values",
+      description: "The principles that guide the way we bake, serve, and care for our customers.",
+      items: {
+        quality: {
+          title: "Quality",
+          description: "We choose dependable ingredients and take pride in every detail.",
+        },
+        freshness: {
+          title: "Freshness",
+          description: "Our sweets are prepared with care so every bite feels fresh.",
+        },
+        creativity: {
+          title: "Creativity",
+          description: "We add a thoughtful, joyful touch to every recipe and design.",
+        },
+        customerCare: {
+          title: "Customer Care",
+          description: "Your happiness is at the heart of every Shakh-e Nabat moment.",
+        },
+      },
+    },
+    difference: {
+      eyebrow: "The Shakh-e Nabat Difference",
+      title: "What Makes Shakh-e Nabat Special?",
+      description: "We turn simple ingredients into joyful experiences with thoughtful recipes, careful preparation, and genuine care for the people we serve.",
+      points: {
+        recipes: "Thoughtful recipes",
+        care: "Care in every detail",
+        celebrations: "Treats for celebrations",
+        experience: "A warm customer experience",
+      },
+    },
+    cta: {
+      eyebrow: "Make your day sweeter",
+      title: "Life is Better with Sweets",
+      description: "Find a delicious favorite for yourself or share a little happiness with someone special.",
+      button: "Explore Our Products",
+      imageAlt: "Strawberry cake and cupcake",
+    },
+  },
+  contact: {
+    hero: {
+      eyebrow: "Contact Us",
+      titleLine1: "Let's Get in",
+      titleLine2: "Touch",
+      description: "Have a question, a sweet idea, or a special moment to plan? We'd love to hear from you and make your next celebration a little sweeter.",
+      helpMessage: "We're happy to help",
+      imageAlt: "Strawberry cake and cupcake",
+    },
+    information: {
+      eyebrow: "We'd Love to Hear from You",
+      title: "Contact Information",
+      description: "Reach out to Shakh-e Nabat whenever you need a little help or a little more sweetness.",
+      details: {
+        location: "Location",
+        phone: "Phone",
+        email: "Email",
+        openingHours: "Opening Hours",
+        openingHoursValue: "Every Day: 8:00 AM – 9:00 PM",
+      },
+    },
+    form: {
+      eyebrow: "Send Us a Message",
+      title: "Let's Talk Sweets",
+      description: "Fill out the form and our Shakh-e Nabat team will be happy to hear from you.",
+      fullName: "Full Name",
+      fullNamePlaceholder: "Your full name",
+      email: "Email Address",
+      emailPlaceholder: "you@example.com",
+      subject: "Subject",
+      subjectPlaceholder: "How can we help?",
+      message: "Message",
+      messagePlaceholder: "Tell us a little about your question or sweet idea...",
+      submit: "Send Message",
+    },
+    faq: {
+      eyebrow: "Shakh-e Nabat Answers",
+      title: "Frequently Asked Questions",
+      description: "A few helpful answers before you get in touch with us.",
+      items: {
+        placeOrder: {
+          question: "How can I place an order?",
+          answer: "Browse our Products page, choose your favorite treats, and add them to your cart. We will take care of the sweet details from there.",
+        },
+        delivery: {
+          question: "Do you offer delivery?",
+          answer: "Yes, we offer delivery for Shakh-e Nabat orders. Contact us with your order details and location so we can help arrange it.",
+        },
+        contact: {
+          question: "How can I contact Shakh-e Nabat?",
+          answer: "Call us at +93 794490787 or email info@shakhenabat.com. We are always happy to help.",
+        },
+        openingHours: {
+          question: "What are your opening hours?",
+          answer: "We are open every day from 8:00 AM to 9:00 PM.",
+        },
+      },
+    },
+  },
   cart: {
     addedMessage: "{{name}} added to cart",
     eyebrow: "Your Shopping Cart",
