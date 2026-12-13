@@ -1,16 +1,18 @@
 /* eslint-disable react-refresh/only-export-components */
 import { useRef, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { CartContext } from "./cartStore";
 
 export { useCart } from "./useCart";
 
 export function CartProvider({ children }) {
+  const { t } = useTranslation();
   const [cartItems, setCartItems] = useState([]);
   const [cartNotice, setCartNotice] = useState("");
   const noticeTimer = useRef(null);
 
   const addToCart = (product) => {
-    setCartNotice(`${product.name} added to cart`);
+    setCartNotice(product.name);
     if (noticeTimer.current) clearTimeout(noticeTimer.current);
     noticeTimer.current = setTimeout(() => setCartNotice(""), 3000);
 
@@ -63,7 +65,7 @@ export function CartProvider({ children }) {
         aria-live="polite"
         className={`fixed bottom-5 end-5 z-50 rounded-xl bg-pink-500 px-5 py-3 text-sm font-semibold text-white shadow-lg transition duration-300 ${cartNotice ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"}`}
       >
-        {cartNotice}
+        {cartNotice && t("cart.addedMessage", { name: cartNotice })}
       </div>
     </CartContext.Provider>
   );

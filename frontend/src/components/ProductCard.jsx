@@ -64,7 +64,14 @@ function ProductCard({ product, localizedContent, labels }) {
 
           <button
             type="button"
-            onClick={() => addToCart({ ...product, quantity: 1 })}
+            onClick={() =>
+              addToCart({
+                ...product,
+                name: displayName,
+                description: displayDescription,
+                quantity: 1,
+              })
+            }
             className="rounded-full bg-pink-500 px-3 py-2 text-xs font-semibold text-white transition hover:bg-pink-600 sm:px-4"
           >
             {labels?.addToCart || "Add to Cart"}
